@@ -1,0 +1,379 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Running Crews in Seoul: The Rules Locals Run By</title>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/*
+-----------------------------------------------
+Korea with Binibi theme (from 비니비의 이것저것노트 v3)
+본문 + 오른쪽 사이드바(검색·카테고리·월별), 카드 목록에 날짜·라벨, 다크 모드 자동
+Blogger가 자동 삽입하는 부품(검색·라벨·보관함·추천글·프로필·Attribution·신고)의 자리를 전부 명시
+----------------------------------------------- */
+:root{
+  --bg:#FFFFFF; --bg2:#F5F7F9; --line:#E4E8EC;
+  --ink:#141A21; --ink2:#4B5563; --muted:#8A94A0;
+  --accent:#1F5AF6; --accent-soft:#E8EEFF;
+  --notice-bg:#FFF7E6; --notice-line:#F0C36D;
+  --radius:14px; --wrap:1080px; --side:280px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0F1317; --bg2:#171C22; --line:#242B33;
+    --ink:#E8ECF0; --ink2:#B4BCC6; --muted:#7C8794;
+    --accent:#6C9BFF; --accent-soft:#1B2740;
+    --notice-bg:#2A2416; --notice-line:#7A5E1E;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.85;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+img{max-width:100%;height:auto;border-radius:10px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+
+/* Blogger 기본 요소 정리 */
+.navbar,#navbar,.blogger-clickTrap{display:none!important}
+body{padding-top:0!important}
+.section,.widget{margin:0}
+.widget h2{display:none}
+.post-header,.post-footer-line-3,.post-location,.post-icons,.post-share-buttons,.feed-links,.post-timestamp{display:none}
+.hidden-widgets{display:none}
+
+/* 헤더 */
+.site-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+#header{flex:0 0 auto}
+#header .titlewrapper h1,#header .titlewrapper h1 a{margin:0;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);line-height:1;display:inline-flex;align-items:center;gap:8px}
+#header .titlewrapper h1::before{content:"";width:26px;height:26px;border-radius:7px;background:url('https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@main/icon-en2-180.png') center/cover no-repeat;display:inline-block;flex:none}
+#header .descriptionwrapper{display:none}
+.site-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{white-space:nowrap;font-size:14px;font-weight:600;color:var(--ink2);padding:8px 12px;border-radius:999px}
+.site-nav a:hover{background:var(--bg2);text-decoration:none;color:var(--ink)}
+
+/* 홈 히어로 */
+.hero{padding:48px 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.hero .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.hero h2{margin:0 0 10px;font-size:34px;line-height:1.2;font-weight:800;letter-spacing:-0.035em}
+.hero p{margin:0 0 22px;color:var(--ink2);font-size:16px;max-width:56ch}
+@media (max-width:600px){.hero{padding:30px 0 6px}.hero h2{font-size:26px}}
+
+/* 2단 레이아웃 */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) var(--side);gap:48px;padding:16px 0 56px}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:32px}}
+body.item-view .layout{grid-template-columns:minmax(0,1fr) var(--side)}
+@media (max-width:900px){body.item-view .layout{grid-template-columns:minmax(0,1fr)}}
+.layout>*{min-width:0}
+.post-body img,.post-body svg,.post-body iframe{max-width:100%;height:auto}
+
+/* 목록: 날짜 라벨 + 카드 */
+h2.date-header{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin:26px 0 8px;text-transform:uppercase}
+.date-outer:first-child h2.date-header{margin-top:6px}
+.blog-posts .post-outer{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:0 0 14px;transition:transform .15s ease,border-color .15s ease}
+.blog-posts .post-outer:hover{transform:translateY(-2px);border-color:var(--accent)}
+.post-title{margin:0 0 8px;font-size:22px;line-height:1.35;font-weight:800;letter-spacing:-0.02em}
+.post-title a{color:var(--ink)}
+.post-title a:hover{text-decoration:none;color:var(--accent)}
+.post-body{color:var(--ink2);font-size:16px}
+.jump-link{margin-top:10px}
+.jump-link a{font-weight:700;font-size:14px}
+.post-body img.thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:4px 0 14px}
+body.item-view .post-body img.thumb{display:none}
+.post-footer{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.post-footer-line{display:contents}
+.post-author{font-weight:600;color:var(--ink2)}
+.post-labels{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.post-labels a{background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:999px;font-weight:600;font-size:12px}
+.post-labels a:hover{text-decoration:none}
+.post-comment-link{margin-left:auto}
+.blog-pager{display:flex;justify-content:space-between;margin:28px 0 0;font-weight:600}
+.blog-pager .home-link{display:none}
+.status-msg-wrap{margin:28px 0 0;width:100%}
+.status-msg-body{position:static;padding:0;background:transparent;color:var(--muted);font-size:15px}
+.status-msg-border,.status-msg-bg{display:none}
+
+/* 글 페이지 */
+body.item-view .blog-posts .post-outer{background:transparent;border:0;padding:0;margin:0}
+body.item-view .blog-posts .post-outer:hover{transform:none}
+body.item-view h2.date-header{margin:34px 0 6px}
+body.item-view .post-title{font-size:34px;line-height:1.25;margin:0 0 22px}
+body.item-view .post-body{color:var(--ink);font-size:17.5px}
+.post-body p.deck{margin:0 0 18px;color:var(--ink2);font-size:17px;line-height:1.7}
+.blog-posts .post-body p.deck{margin:0}
+body.item-view .post-footer{border-top:1px solid var(--line);padding-top:16px;margin-top:36px}
+@media (max-width:600px){body.item-view .post-title{font-size:27px}}
+.post-body p{margin:0 0 1.15em}
+.post-body h2{font-size:22px;font-weight:800;letter-spacing:-0.02em;margin:2em 0 .7em;padding-left:14px;border-left:4px solid var(--accent);line-height:1.35}
+.post-body h3{font-size:19px;font-weight:700;margin:1.6em 0 .6em}
+.post-body ul,.post-body ol{padding-left:1.4em;margin:0 0 1.15em}
+.post-body li{margin-bottom:.35em}
+.post-body blockquote{margin:1.4em 0;padding:14px 18px;background:var(--bg2);border-left:4px solid var(--line);border-radius:0 10px 10px 0;color:var(--ink2)}
+.post-body table{width:100%;border-collapse:collapse;font-size:15px;margin:1.2em 0;display:block;overflow-x:auto}
+.post-body th,.post-body td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+@media (max-width:600px){.post-body table{font-size:14px}.post-body th,.post-body td{white-space:nowrap;padding:8px 10px}}
+.post-body th{background:var(--bg2);font-weight:700;white-space:nowrap}
+.post-body code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--bg2);padding:2px 6px;border-radius:6px}
+.post-body sup{font-size:11px;line-height:0;margin-left:2px}
+.post-body sup a{color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 5px;font-weight:600}
+.post-body sup a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+.post-body .notice{background:var(--notice-bg);border:1px solid var(--notice-line);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--ink2);margin:2em 0 0}
+.post-body hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+/* 강조 */
+.post-body strong{font-weight:800;color:var(--ink)}
+.post-body em{font-style:normal;color:var(--accent);font-weight:600}
+.post-body u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.post-body mark{background:var(--accent-soft);color:var(--ink);padding:0 4px;border-radius:3px}
+/* 핵심 숫자 타일 */
+.post-body .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 1.4em}
+.post-body .kv>div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.post-body .kv b{display:block;font-size:26px;font-weight:800;letter-spacing:-0.02em;line-height:1.1;color:var(--ink)}
+.post-body .kv span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+.post-body .kv i{font-style:normal;font-size:12px;font-weight:700;color:var(--accent)}
+/* 3줄 요약 */
+.post-body .tldr{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 1.6em;font-size:15.5px}
+.post-body .tldr>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.post-body .tldr ul{margin:0;padding-left:1.2em}
+.post-body .tldr li{margin-bottom:.3em}
+/* 차트 */
+.post-body figure.chart{margin:1.4em 0;padding:16px 16px 10px;background:var(--bg2);border:1px solid var(--line);border-radius:12px}
+.post-body figure.chart svg{display:block;width:100%;height:auto}
+.post-body figure.chart figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+/* 표 */
+.post-body table{border-radius:10px;border:1px solid var(--line)}
+.post-body td b{font-weight:800}
+.post-body .check{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:1.4em 0}
+.post-body .check>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .check ul{margin:0;padding-left:1.2em}
+.post-body .tldr li b,.post-body .check li b{color:var(--ink)}
+/* 자주 묻는 질문: 질문은 굵게, 답은 첫 마디가 결론 */
+.post-body .faq{border-top:1px solid var(--line);margin:2em 0 1.4em;padding-top:1em}
+.post-body .faq>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.post-body .faq dl{margin:0}
+.post-body .faq dt{font-weight:700;color:var(--ink);margin:1em 0 .3em;padding-left:1.6em;position:relative}
+.post-body .faq dt::before{content:'Q';position:absolute;left:0;color:var(--accent);font-weight:800}
+.post-body .faq dd{margin:0 0 .6em;padding-left:1.6em;color:var(--ink2)}
+/* 표 바로 아래 한 줄 캡션(출처·기준일) */
+.post-body p.table-note{font-size:13px;color:var(--muted);margin:-.6em 0 1.2em}
+/* 다음에 읽을 글: 손으로 고른 링크 2개 */
+.post-body .next{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:2em 0 1em}
+.post-body .next>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .next ul{margin:0;padding-left:1.1em}
+.post-body .next a{font-weight:700}
+/* 작성자 상자: 캐릭터 + 소개 + 이 글을 만드는 방법 */
+.post-body .author{display:flex;gap:14px;align-items:flex-start;background:var(--bg2);border-radius:14px;padding:16px 18px;margin:2.4em 0 0}
+.post-body .author img{width:96px;height:128px;border-radius:12px;object-fit:cover;flex:none;margin:0;border:0}
+.post-body .author b{display:block;color:var(--ink);font-size:16px}
+.post-body .author p{margin:.2em 0 0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
+.post-body .author p.how{font-size:13px;color:var(--muted);margin-top:.5em}
+/* 제 경우 (1인칭 관점) */
+.post-body .me{border:1px dashed var(--accent);border-radius:12px;padding:14px 18px;margin:1.6em 0;font-size:15.5px;color:var(--ink)}
+.post-body .me b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+/* 대표 사진 */
+.post-body figure.cover{margin:0 0 1.4em}
+.post-body figure.cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.post-body figure.cover figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+/* 본문 이미지 */
+.post-body figure.img{margin:1.4em 0}
+.post-body figure.img img{width:100%;max-height:520px;object-fit:cover;border-radius:12px}
+.post-body figure.img figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+/* 용어 설명 드롭박스 */
+.post-body details.term{border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin:.9em 0;padding:0}
+.post-body details.term summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:14.5px;list-style:none;display:flex;align-items:center;gap:8px}
+.post-body details.term summary::before{content:"?";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;flex:0 0 auto}
+.post-body details.term summary::-webkit-details-marker{display:none}
+.post-body details.term[open] summary{border-bottom:1px solid var(--line)}
+.post-body details.term p{margin:0;padding:10px 14px 12px;font-size:14.5px;color:var(--ink2)}
+/* 더 깊이 */
+.post-body .deeper{border:1px solid var(--line);border-left:4px solid var(--ink2);border-radius:0 12px 12px 0;padding:14px 18px;margin:1.6em 0;background:var(--bg)}
+.post-body .deeper b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
+.post-body .deeper ul{margin:0;padding-left:1.2em}
+.post-body .deeper li{margin-bottom:.45em}
+
+/* 댓글 */
+.comments{margin-top:36px}
+.comments h4{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 10px}
+#comment-post-message{margin-top:20px}
+
+/* 사이드바 */
+.sidebar .widget{margin:0 0 30px}
+.sidebar .widget h2{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li{margin:0}
+/* 검색 */
+.BlogSearch table,.BlogSearch tbody{display:block;width:100%}
+.BlogSearch tr{display:flex;gap:6px;align-items:center}
+.BlogSearch td{display:block;padding:0;border:0}
+.BlogSearch td.gsc-input{flex:1}
+.BlogSearch input.gsc-input{width:100%;height:40px;font:inherit;font-size:14px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);outline:none;margin:0}
+.BlogSearch input.gsc-input:focus{border-color:var(--accent)}
+.BlogSearch input.gsc-search-button{height:40px;font:inherit;font-size:13px;font-weight:700;padding:0 14px;border:0;border-radius:10px;background:var(--accent);color:#fff;cursor:pointer;margin:0}
+/* 카테고리(라벨) → 칩 */
+.sidebar .Label ul{display:flex;flex-wrap:wrap;gap:8px}
+.sidebar .Label li a{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.sidebar .Label li a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.sidebar .Label li span{font-size:12px;color:var(--muted);margin-left:2px}
+/* 월별 보관함 → 평평한 목록 */
+.sidebar .BlogArchive .toggle,.sidebar .BlogArchive ul.posts{display:none}
+.sidebar .BlogArchive li.archivedate{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.sidebar .BlogArchive li.archivedate a{color:var(--ink2);font-weight:600}
+.sidebar .BlogArchive .post-count{color:var(--muted);font-size:12px;margin-left:4px}
+.sidebar .BlogArchive ul.hierarchy ul.hierarchy{padding-left:12px}
+/* 사이드바 소개 박스 */
+.side-about{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:14px;color:var(--ink2);margin-bottom:30px}
+.side-about strong{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+
+/* 푸터 */
+.site-footer{border-top:1px solid var(--line);background:var(--bg2);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+.site-footer .PageList ul{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.site-footer .PageList a{color:var(--ink2);font-weight:600}
+.footer-note{margin:0 0 10px;max-width:60ch}
+.footer-meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12px;color:var(--muted)}
+.footer-meta .section,.footer-meta .widget,.footer-meta .widget-content,.footer-meta h3{display:inline;margin:0;font-size:12px;font-weight:400;text-align:left!important}
+.footer-meta .widget{margin-right:16px}
+.footer-meta a{color:var(--muted)}
+
+.preview-bar{background:#FFF4D6;color:#5B4500;font-size:13px;line-height:1.5;padding:8px 16px;text-align:center}
+</style></head>
+<body class="item-view"><div class="preview-bar">Preview (private draft). Merging the PR publishes it.</div>
+<header class="site-header"><div class="wrap"><div id="header"><div class="titlewrapper"><h1>Korea with Binibi</h1></div></div></div></header>
+<div class="wrap"><div class="layout" style="grid-template-columns:minmax(0,1fr)"><main><div class="blog-posts"><div class="post-outer">
+<h3 class="post-title">Running Crews in Seoul: The Rules Locals Run By</h3><div class="post-body"><img class="thumb" src="https://images.pexels.com/photos/5319373/pexels-photo-5319373.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="" width="1200" height="675" loading="lazy"/><p class="deck">Why Seoul parks put up signs for running crews, which group limits actually bind, and the free subway runner rooms visitors miss.</p><div class="tldr"><b>Quick answer</b><ul>
+<li><b>Most rules are signs, not laws</b>: Seoul's seven "runtiquette" rules ask crews to run in single file or small groups, and most park rules rely on runners going along with them.</li>
+<li><b>Two places name a number</b>: Banpo Sports Complex restricts groups of five or more on its track, and Songpa asks runners around Seokchon Lake to stay under three.</li>
+<li><b>Free runner rooms, one catch</b>: three subway stations have free runner rooms open 05:30-23:00, but the door opens with a Naver QR pass or KakaoTalk check, so <u>set up one of those apps before you lace up</u>.</li>
+</ul></div><!--more--><figure class="cover"><img src="https://images.pexels.com/photos/5319373/pexels-photo-5319373.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Four runners in hoodies jogging together across a bridge walkway, seen from behind" width="1200" height="800" loading="lazy"/><figcaption>Four runners in hoodies jogging together across a bridge walkway, seen from behind · Photo: <a href="https://www.pexels.com/photo/back-view-of-a-people-jugging-together-5319373/" rel="nofollow">cottonbro studio</a> / Pexels</figcaption></figure>
+
+<p>No law in Korea fines you for running in a pack of twenty, or for running shirtless. In Seoul, the signs do that job instead. On a busy evening path a crew can fill the way edge to edge, and complaints about exactly that keep piling up online.</p>
+<h2>🏃 Why did Seoul start writing rules for runners?</h2>
+<p><strong>Because running went from a solo habit to a group activity fast, and the paths didn't get any wider.</strong> The share of regular sports participants who named running as a main activity rose to 7.7% in 2025 from 4.8% a year earlier, according to the Ministry of Culture, Sports and Tourism.</p>
+<details class="term"><summary>What is a running crew (러닝크루, reo-ning keu-ru)?</summary><p>A running club, usually organized online, that meets on a fixed night at a fixed spot and runs together at a set pace. Many are as much about meeting people as about training, and some draw dozens of runners a night.</p></details>
+
+<p>Complaints online describe crews blocking a whole path and stopping for photos at crosswalks.</p>
+<p>The public mood has turned cool. In a May 2026 Embrain survey of 1,000 people aged 13 to 59, 44.9% viewed running crews unfavorably and 33.9% favorably. <em>The same survey found 66.6% said etiquette and voluntary culture matter more than regulation</em>, which is roughly the city's own position.</p>
+<details class="term"><summary>What is runtiquette (런티켓, reon-ti-ket)?</summary><p>Running plus etiquette: the Korean nickname for Seoul's runner manners campaign. It's a set of polite requests, not an ordinance, and it's mostly aimed at groups.</p></details>
+
+<p>So the <a href="https://www.koreaherald.com/article/10770544">Seoul Metropolitan Government and the Korea Sports Safety Foundation</a> wrote seven rules from the most common complaints. Run in small groups or single file on narrow paths, mind your own and others' safety when taking photos, and watch for pedestrians and cyclists. The rest cover picking up your trash, keeping noise down, warming up and drinking water. The campaign launched in 2024 with 25 civilian running crews signing on.</p>
+<h2>📍 Where are group runs actually limited?</h2>
+<p><strong>Only one place sets a hard group-size limit: the Banpo stadium track.</strong> Everything else is a request on a banner or a park sign.</p>
+<table>
+<thead>
+<tr>
+<th>Place</th>
+<th>What it says</th>
+<th>How firm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🏟️ Banpo Sports Complex track (Seocho-gu)</td>
+<td>Groups of 5 or more restricted; 2 m between runners</td>
+<td>Facility rule since Oct. 1, 2024</td>
+</tr>
+<tr>
+<td>🌳 Seokchon Lake, Songpa Naru Park (Songpa-gu)</td>
+<td>Avoid running in groups of 3 or more</td>
+<td>Recommendation on banners</td>
+</tr>
+<tr>
+<td>🌳 Yeouido Park</td>
+<td>No shirtless running, no clapping or shouting, no group running, no yelling "move aside"</td>
+<td>Park sign</td>
+</tr>
+<tr>
+<td>🌊 Seongbukcheon stream (Seongbuk-gu)</td>
+<td>Walk on the right, run in single file</td>
+<td>Banners and announcements</td>
+</tr>
+<tr>
+<td>🗺️ Seoul, citywide</td>
+<td>Seven runtiquette rules</td>
+<td>Campaign, not an ordinance</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">Sources: Newsis (2024-10-08), The Korea Herald (2026-06-14), The Korea Times (2025-10-11), Seoul Economic Daily (2026-05-11).</p>
+
+<p>The table makes Seoul look strict, but most of it can't be enforced. The Korea Herald notes most of these rules rely on voluntary compliance, though park staff may still walk over and interrupt your run.</p>
+<p>Banpo is the exception. Seocho-gu brought in its track rule on Oct. 1, 2024, after a public complaint about crews taking over the track and running paid lessons there. For clubs of 10 or more, the district suggests splitting into groups of four, three and three.</p>
+<figure class="img"><img src="https://images.pexels.com/photos/8454936/pexels-photo-8454936.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Curving lanes on a red running track, marked with white lines" width="1200" height="801" loading="lazy"/><figcaption>Curving lanes on a red running track, marked with white lines · Photo: <a href="https://www.pexels.com/photo/track-and-field-rubber-floor-with-markings-8454936/" rel="nofollow">Mikhail Nilov</a> / Pexels</figcaption></figure>
+
+<p>Parks can't ban crews outright. When a resident asked Seoul Children's Grand Park to stop group runs in 2024, the park answered that it can only act on what the city park ordinance bans, such as foul noise, odor or uncollected pet waste.</p>
+<h2>🔑 Where can a visitor change, stash a bag and join a run?</h2>
+<p><strong>In three subway stations, for free, from 05:30 to 23:00, as long as you can get past the door.</strong> Seoul built runner rooms inside Gwanghwamun (Line 5), Hoehyeon (Line 4) and World Cup Stadium (Line 6) stations.</p>
+<p>Each has changing rooms and lockers, plus a vending machine selling things like socks and knee supports. The lockers run on Seoul Metro's T-locker system (또타라커, tto-ta-ra-keo) and lock and unlock through an app.</p>
+<figure class="img"><img src="https://images.pexels.com/photos/12255816/pexels-photo-12255816.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="A wall of grey metal lockers with numbered doors, a few left ajar" width="1200" height="800" loading="lazy"/><figcaption>A wall of grey metal lockers with numbered doors, a few left ajar · Photo: <a href="https://www.pexels.com/photo/lockers-12255816/" rel="nofollow">Jan van der Wolf</a> / Pexels</figcaption></figure>
+
+<table>
+<thead>
+<tr>
+<th>Station</th>
+<th>Where inside</th>
+<th>Hours</th>
+<th>Showers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gwanghwamun, Line 5</td>
+<td>B2, about 41 m from Exit 8; reach it from Exit 1 or 8 only</td>
+<td>05:30-23:00 daily</td>
+<td>No</td>
+</tr>
+<tr>
+<td>World Cup Stadium, Line 6</td>
+<td>B1, by the gates toward Exit 3</td>
+<td>05:30-23:00 daily</td>
+<td>Not listed</td>
+</tr>
+<tr>
+<td>Hoehyeon, Line 4</td>
+<td>On the way up to Namsan</td>
+<td>05:30-23:00 daily</td>
+<td>Not listed</td>
+</tr>
+<tr>
+<td>Yeouido Hangang Park info center</td>
+<td>Ground floor</td>
+<td>06:30-22:00, cleaning 16:00-17:00</td>
+<td>Yes, free</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">Sources: Seoul Metropolitan Government (2025-10-23) and Seoul Mediahub (2025-11-17, 2026-01-05, 2026-10-13).</p>
+
+<p><strong>The catch is the door.</strong> The station rooms open with a Naver QR pass or a KakaoTalk check, and the Gwanghwamun room has no staff on site. The free shower at Yeouido Hangang Park uses a Naver app QR code that asks you to verify your identity first.</p>
+<p>None of the notices lists another way in. If you're visiting, <u>set up Naver or KakaoTalk and try the QR step at your hotel</u>, not at the door in running shorts. The Yeouido shower has five booths each for men and women, asks you to bring your own toiletries and keep it to 20 minutes.</p>
+<p>❄️ <strong>In December, skip the city's big Thursday crew and book a session at the station rooms instead.</strong> The 7979 Seoul Running Crew meets Thursdays from 19:00 to 21:00 in three areas: Gwanghwamun, Banpo, Yeouido. Its 2026 season ran until the end of October.</p>
+<p>During the season, sign-ups opened every Monday on Seoul's public reservation site and the Dongma Club site.</p>
+<p>The runner rooms are the winter option. Each holds one or two sessions a week for 15 to 20 people, first come, first served, with a coach, and all of them are free. In winter they move mostly indoors, toward injury prevention and recovery. Booking is on <a href="https://runbase.co.kr">Runbase</a>, the rooms' sign-up platform.</p>
+<p>Gwanghwamun leans toward morning runs for office workers, Hoehyeon eases beginners in with walking and light runs around Namsan, and World Cup Stadium runs longer outings of 15 km or more around the park.</p>
+<div class="me"><b>My take</b>
+I run about 30 minutes most days. For a visitor, the station rooms are the most useful part: change, leave your bag in a locker and run before a day of sightseeing. If I were joining a group here, I'd pick a coached Runbase session over showing up to a crew's meeting point, because the coach already knows which stretches are narrow.
+</div>
+
+<div class="faq"><b>FAQ</b><dl>
+<dt>Can I just run on the Han River bike lane when the footpath is crowded?</dt>
+<dd>No. Running on bicycle-only roads is illegal and can bring a fine under the Road Traffic Act. If the walking side is packed, drop to a jog behind the slower group and wait for a gap rather than drift into the bike lane.</dd>
+<dt>Is running shirtless in summer actually banned?</dt>
+<dd>Not by law: the Constitutional Court struck down the old public-exposure fine in 2016. Seoul's own runner guide still asks for modest clothing, and Yeouido Park's sign names it first, so a T-shirt avoids the stares.</dd>
+</dl></div>
+
+<p>Run in small groups or single file and keep to your side of the path. Then open Runbase the week you land and grab a seat in that week's free sessions.</p>
+<p class="notice">Prices and hours were checked on 2026-12-02; they change, so double-check before you go.</p>
+<div class="next"><b>Read next</b><ul><li><a href="https://korea-by-numbers.blogspot.com/2026/10/jjimjilbang-etiquette-what-first-timers.html">Jjimjilbang Etiquette: What First-Timers Get Wrong</a></li><li><a href="https://korea-by-numbers.blogspot.com/2026/11/seouls-ddareungi-bike-share-what.html">Seoul&#x27;s Ddareungi Bike Share: What a Visitor Actually Pays</a></li></ul></div>
+
+<h2>Sources</h2>
+<ul>
+<li>[official] <a href="https://news.seoul.go.kr/citybuild/archives/529371">Seoul Metropolitan Government, runner support spaces in three subway stations (2025-10-23)</a></li>
+<li>[official] <a href="https://mediahub.seoul.go.kr/archives/2016107">Seoul Mediahub, Gwanghwamun Station runner space (2025-11-17)</a></li>
+<li>[official] <a href="https://mediahub.seoul.go.kr/archives/2019619">Seoul Mediahub, World Cup Stadium Station runner space (2026-10-13)</a></li>
+<li>[official] <a href="https://mediahub.seoul.go.kr/archives/2016697">Seoul Mediahub, free shower at Yeouido Hangang Park (2026-01-05)</a></li>
+<li>[official] <a href="https://mediahub.seoul.go.kr/archives/2019243">Seoul Mediahub, 7979 Seoul Running Crew 2026 season (2026-09-01)</a></li>
+<li>[press] <a href="https://www.koreaherald.com/article/10770544">The Korea Herald, running etiquette rules and park restrictions (2026-06-14)</a></li>
+<li>[press] <a href="https://en.sedaily.com/society/2026/05/11/running-crews-face-backlash-as-complaints-mount-in-seoul">Seoul Economic Daily, running crew backlash and Embrain survey (2026-05-11)</a></li>
+<li>[press] <a href="https://www.newsis.com/view/NISX20241008_0002912290">Newsis, Seocho-gu's Banpo track rule and park responses (2024-10-08)</a></li>
+<li>[press] <a href="https://www.koreatimes.co.kr/amp/southkorea/society/20251011/shirtless-runners-and-group-running-stir-debate-in-korea-over-freedom-vs-public-nuisance">The Korea Times, debate over shirtless running and group runs (2025-10-11)</a></li>
+</ul><div class="author"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@cb92786aa04eedf1a1dc56e668e2da27bfc78cac/author-la-480.jpg" alt="Illustration of Binibi, the author (AI-drawn)" width="96" height="128"/><div><b>Binibi</b><p>A Korean living in Seoul who checks the timetable before trusting the brochure.</p><p class="how">Drafted and researched with AI help, checked against the sources, then read and approved by me before it goes up.</p></div></div><!--post:2026-12-02-seoul-running-crew-etiquette--></div>
+</div></div></main></div></div></body></html>
