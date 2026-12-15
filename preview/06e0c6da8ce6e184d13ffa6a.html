@@ -236,7 +236,50 @@ body.item-view .post-footer{border-top:1px solid var(--line);padding-top:16px;ma
 
 .preview-bar{background:#FFF4D6;color:#5B4500;font-size:13px;line-height:1.5;padding:8px 16px;text-align:center}
 </style></head>
-<body class="item-view"><div class="preview-bar">Preview (private draft). Merging the PR publishes it.</div>
+<body class="item-view"><div style="position:sticky;top:0;z-index:9;background:#E8F5EE;padding:10px 16px;text-align:center">
+<button id="cp" style="font-size:16px;padding:10px 18px;border-radius:8px;border:0;background:#0a7d45;color:#fff">📋 전체 복사</button>
+<span id="cpok" style="margin-left:8px;font-size:14px"></span>
+<textarea id="cpt" readonly style="position:absolute;left:-9999px">✍️ 내 경험 넣기 — 사실일 때만 체크
+
+🎯 이번 글의 목적
+
+떡국을 처음 끓여 보는 외국인 독자가 국물이 뿌옇게 망하지 않고 한 번에 성공하게 돕는 글이에요. 핵심은 떡을 따로 30초~1분 데치는 한 단계이고, 설날 떡국을 먹으면 한 살 먹는다는 풍습의 뜻도 함께 전해요.
+
+🧭 주요 토픽·전할 내용
+
+- 재료 9가지와 분량: Korean Bapsang 레시피 기준으로, 무게를 재야 할 건 떡뿐이라는 것
+- 만드는 순서와 떡 따로 데치기: 30초~1분 먼저 데쳐야 국물이 맑다는 핵심 팁
+- 한 살 먹는 풍습: 동국세시기 기록과 2023년 만 나이 통일로 법적 의미는 사라졌다는 것
+- 지역별 떡국: 떡만둣국, 경기도 조랭이떡국 같은 변형
+- 자주 막히는 곳: 국간장이 없을 때 대신 쓸 것, 지단을 깔끔하게 부치는 법
+
+🙋 내 경험을 넣을 질문 5개
+
+자리마다 실제로 맞는 문장 하나에만 체크하세요. 체크하지 않은 자리는 글에서 빠져요.
+직접 쓰려면 PR에 댓글로 편하게 남기세요(명령어 필요 없음). 알맞은 자리를 골라 글 말투로 다듬어 넣어요.
+
+자리 1 · 떡국을 직접 끓여 본 적 있어요? 누가 끓였고, 국물이 뿌옇게 되거나 떡이 풀어진 적이 있었어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 2 · 올해나 작년 설날 아침에 떡국 먹었어요? 누구랑 어디서 먹었고, &#x27;이제 한 살 더 먹었네&#x27; 같은 말을 들었어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 3 · 떡국 떡은 보통 어디서 사요? 마트·시장·방앗간 중 어디이고, 한 봉지에 얼마쯤 줬어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 4 · 집 떡국은 어떤 버전이에요? 만두를 넣는지, 국물은 소고기·멸치·사골 중 뭔지, 다른 집이나 지역 떡국 보고 놀란 적 있어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 5 · 떡국 사진 찍어 둔 게 있어요? 고명은 지단·김·파 중 뭘 올렸어요? (이번 설에 찍으면 이 글에 넣을 수 있어요)
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)</textarea></div>
+<script>document.getElementById("cp").onclick=function(){var t=document.getElementById("cpt"),ok=document.getElementById("cpok");
+function done(){ok.textContent="복사됐어요"}function old(){t.select();t.setSelectionRange(0,t.value.length);document.execCommand("copy");done()}
+if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(done,old)}else{old()}}</script><div class="preview-bar">Preview (private draft). Merging the PR publishes it.</div>
 <header class="site-header"><div class="wrap"><div id="header"><div class="titlewrapper"><h1>Korea with Binibi</h1></div></div></div></header>
 <div class="wrap"><div class="layout" style="grid-template-columns:minmax(0,1fr)"><main><div class="blog-posts"><div class="post-outer">
 <h3 class="post-title">How to Make Tteokguk, Korea&#x27;s New Year Rice Cake Soup</h3><div class="post-body"><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tteokguk.jpg/1280px-Tteokguk.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" width="1200" height="675" loading="lazy"/><p class="deck">A tteokguk recipe with sourced quantities, the Korean trick that keeps the broth clear, and why the soup's age-old New Year custom stopped being law in 2023.</p><!--more--><figure class="cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tteokguk.jpg/1280px-Tteokguk.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="A bowl of tteokguk in pale beef broth, with chunks of beef, strips of yellow and white egg garnish and visible white rice cake ovals, next to side dishes of seasoned bracken and japchae" width="1200" height="900" loading="lazy"/><figcaption>A bowl of tteokguk in pale beef broth, with chunks of beef, strips of yellow and white egg garnish and visible white rice cake ovals, next to side dishes of seasoned bracken and japchae · Photo: <a href="https://commons.wikimedia.org/wiki/File:Tteokguk.jpg" rel="nofollow">soscs</a> / Wikimedia Commons (CC0)</figcaption></figure><p>Tteokguk is the easiest traditional Korean dish to get wrong, and the rice cake is almost always the reason, not the broth. Drop the sliced ovals straight into simmering stock and by the time the bowl reaches the table, the liquid has gone starchy and pale while the edges have started to dissolve. Korean cooks have been fixing that one step for longer than anyone's written recipe box, and it has nothing to do with how good your beef stock turns out. Seollal morning in a Korean kitchen starts with that same small decision, repeated in millions of pots at once, before the first spoonful ever gets credit for adding a year to anyone's age.</p>
