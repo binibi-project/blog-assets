@@ -1,0 +1,407 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Korea&#x27;s Year-End Tax Settlement for Foreign Workers</title>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/*
+-----------------------------------------------
+Korea with Binibi theme (from 비니비의 이것저것노트 v3)
+본문 + 오른쪽 사이드바(검색·카테고리·월별), 카드 목록에 날짜·라벨, 다크 모드 자동
+Blogger가 자동 삽입하는 부품(검색·라벨·보관함·추천글·프로필·Attribution·신고)의 자리를 전부 명시
+----------------------------------------------- */
+:root{
+  --bg:#FFFFFF; --bg2:#F5F7F9; --line:#E4E8EC;
+  --ink:#141A21; --ink2:#4B5563; --muted:#8A94A0;
+  --accent:#1F5AF6; --accent-soft:#E8EEFF;
+  --notice-bg:#FFF7E6; --notice-line:#F0C36D;
+  --radius:14px; --wrap:1080px; --side:280px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0F1317; --bg2:#171C22; --line:#242B33;
+    --ink:#E8ECF0; --ink2:#B4BCC6; --muted:#7C8794;
+    --accent:#6C9BFF; --accent-soft:#1B2740;
+    --notice-bg:#2A2416; --notice-line:#7A5E1E;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.85;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+img{max-width:100%;height:auto;border-radius:10px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+
+/* Blogger 기본 요소 정리 */
+.navbar,#navbar,.blogger-clickTrap{display:none!important}
+body{padding-top:0!important}
+.section,.widget{margin:0}
+.widget h2{display:none}
+.post-header,.post-footer-line-3,.post-location,.post-icons,.post-share-buttons,.feed-links,.post-timestamp{display:none}
+.hidden-widgets{display:none}
+
+/* 헤더 */
+.site-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+#header{flex:0 0 auto}
+#header .titlewrapper h1,#header .titlewrapper h1 a{margin:0;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);line-height:1;display:inline-flex;align-items:center;gap:8px}
+#header .titlewrapper h1::before{content:"";width:26px;height:26px;border-radius:7px;background:url('https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@main/icon-en2-180.png') center/cover no-repeat;display:inline-block;flex:none}
+#header .descriptionwrapper{display:none}
+.site-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{white-space:nowrap;font-size:14px;font-weight:600;color:var(--ink2);padding:8px 12px;border-radius:999px}
+.site-nav a:hover{background:var(--bg2);text-decoration:none;color:var(--ink)}
+
+/* 홈 히어로 */
+.hero{padding:48px 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.hero .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.hero h2{margin:0 0 10px;font-size:34px;line-height:1.2;font-weight:800;letter-spacing:-0.035em}
+.hero p{margin:0 0 22px;color:var(--ink2);font-size:16px;max-width:56ch}
+@media (max-width:600px){.hero{padding:30px 0 6px}.hero h2{font-size:26px}}
+
+/* 2단 레이아웃 */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) var(--side);gap:48px;padding:16px 0 56px}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:32px}}
+body.item-view .layout{grid-template-columns:minmax(0,1fr) var(--side)}
+@media (max-width:900px){body.item-view .layout{grid-template-columns:minmax(0,1fr)}}
+.layout>*{min-width:0}
+.post-body img,.post-body svg,.post-body iframe{max-width:100%;height:auto}
+
+/* 목록: 날짜 라벨 + 카드 */
+h2.date-header{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin:26px 0 8px;text-transform:uppercase}
+.date-outer:first-child h2.date-header{margin-top:6px}
+.blog-posts .post-outer{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:0 0 14px;transition:transform .15s ease,border-color .15s ease}
+.blog-posts .post-outer:hover{transform:translateY(-2px);border-color:var(--accent)}
+.post-title{margin:0 0 8px;font-size:22px;line-height:1.35;font-weight:800;letter-spacing:-0.02em}
+.post-title a{color:var(--ink)}
+.post-title a:hover{text-decoration:none;color:var(--accent)}
+.post-body{color:var(--ink2);font-size:16px}
+.jump-link{margin-top:10px}
+.jump-link a{font-weight:700;font-size:14px}
+.post-body img.thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:4px 0 14px}
+body.item-view .post-body img.thumb{display:none}
+.post-footer{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.post-footer-line{display:contents}
+.post-author{font-weight:600;color:var(--ink2)}
+.post-labels{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.post-labels a{background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:999px;font-weight:600;font-size:12px}
+.post-labels a:hover{text-decoration:none}
+.post-comment-link{margin-left:auto}
+.blog-pager{display:flex;justify-content:space-between;margin:28px 0 0;font-weight:600}
+.blog-pager .home-link{display:none}
+.status-msg-wrap{margin:28px 0 0;width:100%}
+.status-msg-body{position:static;padding:0;background:transparent;color:var(--muted);font-size:15px}
+.status-msg-border,.status-msg-bg{display:none}
+
+/* 글 페이지 */
+body.item-view .blog-posts .post-outer{background:transparent;border:0;padding:0;margin:0}
+body.item-view .blog-posts .post-outer:hover{transform:none}
+body.item-view h2.date-header{margin:34px 0 6px}
+body.item-view .post-title{font-size:34px;line-height:1.25;margin:0 0 22px}
+body.item-view .post-body{color:var(--ink);font-size:17.5px}
+.post-body p.deck{margin:0 0 18px;color:var(--ink2);font-size:17px;line-height:1.7}
+.blog-posts .post-body p.deck{margin:0}
+body.item-view .post-footer{border-top:1px solid var(--line);padding-top:16px;margin-top:36px}
+@media (max-width:600px){body.item-view .post-title{font-size:27px}}
+.post-body p{margin:0 0 1.15em}
+.post-body h2{font-size:22px;font-weight:800;letter-spacing:-0.02em;margin:2em 0 .7em;padding-left:14px;border-left:4px solid var(--accent);line-height:1.35}
+.post-body h3{font-size:19px;font-weight:700;margin:1.6em 0 .6em}
+.post-body ul,.post-body ol{padding-left:1.4em;margin:0 0 1.15em}
+.post-body li{margin-bottom:.35em}
+.post-body blockquote{margin:1.4em 0;padding:14px 18px;background:var(--bg2);border-left:4px solid var(--line);border-radius:0 10px 10px 0;color:var(--ink2)}
+.post-body table{width:100%;border-collapse:collapse;font-size:15px;margin:1.2em 0;display:block;overflow-x:auto}
+.post-body th,.post-body td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+@media (max-width:600px){.post-body table{font-size:14px}.post-body th,.post-body td{white-space:nowrap;padding:8px 10px}}
+.post-body th{background:var(--bg2);font-weight:700;white-space:nowrap}
+.post-body code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--bg2);padding:2px 6px;border-radius:6px}
+.post-body sup{font-size:11px;line-height:0;margin-left:2px}
+.post-body sup a{color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 5px;font-weight:600}
+.post-body sup a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+.post-body .notice{background:var(--notice-bg);border:1px solid var(--notice-line);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--ink2);margin:2em 0 0}
+.post-body hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+/* 강조 */
+.post-body strong{font-weight:800;color:var(--ink)}
+.post-body em{font-style:normal;color:var(--accent);font-weight:600}
+.post-body u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.post-body mark{background:var(--accent-soft);color:var(--ink);padding:0 4px;border-radius:3px}
+/* 핵심 숫자 타일 */
+.post-body .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 1.4em}
+.post-body .kv>div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.post-body .kv b{display:block;font-size:26px;font-weight:800;letter-spacing:-0.02em;line-height:1.1;color:var(--ink)}
+.post-body .kv span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+.post-body .kv i{font-style:normal;font-size:12px;font-weight:700;color:var(--accent)}
+/* 3줄 요약 */
+.post-body .tldr{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 1.6em;font-size:15.5px}
+.post-body .tldr>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.post-body .tldr ul{margin:0;padding-left:1.2em}
+.post-body .tldr li{margin-bottom:.3em}
+/* 차트 */
+.post-body figure.chart{margin:1.4em 0;padding:16px 16px 10px;background:var(--bg2);border:1px solid var(--line);border-radius:12px}
+.post-body figure.chart svg{display:block;width:100%;height:auto}
+.post-body figure.chart figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+/* 표 */
+.post-body table{border-radius:10px;border:1px solid var(--line)}
+.post-body td b{font-weight:800}
+.post-body .check{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:1.4em 0}
+.post-body .check>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .check ul{margin:0;padding-left:1.2em}
+.post-body .tldr li b,.post-body .check li b{color:var(--ink)}
+/* 자주 묻는 질문: 질문은 굵게, 답은 첫 마디가 결론 */
+.post-body .faq{border-top:1px solid var(--line);margin:2em 0 1.4em;padding-top:1em}
+.post-body .faq>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.post-body .faq dl{margin:0}
+.post-body .faq dt{font-weight:700;color:var(--ink);margin:1em 0 .3em;padding-left:1.6em;position:relative}
+.post-body .faq dt::before{content:'Q';position:absolute;left:0;color:var(--accent);font-weight:800}
+.post-body .faq dd{margin:0 0 .6em;padding-left:1.6em;color:var(--ink2)}
+/* 표 바로 아래 한 줄 캡션(출처·기준일) */
+.post-body p.table-note{font-size:13px;color:var(--muted);margin:-.6em 0 1.2em}
+/* 다음에 읽을 글: 손으로 고른 링크 2개 */
+.post-body .next{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:2em 0 1em}
+.post-body .next>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .next ul{margin:0;padding-left:1.1em}
+.post-body .next a{font-weight:700}
+/* 작성자 상자: 캐릭터 + 소개 + 이 글을 만드는 방법 */
+.post-body .author{display:flex;gap:14px;align-items:flex-start;background:var(--bg2);border-radius:14px;padding:16px 18px;margin:2.4em 0 0}
+.post-body .author img{width:96px;height:128px;border-radius:12px;object-fit:cover;flex:none;margin:0;border:0}
+.post-body .author b{display:block;color:var(--ink);font-size:16px}
+.post-body .author p{margin:.2em 0 0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
+.post-body .author p.how{font-size:13px;color:var(--muted);margin-top:.5em}
+/* 제 경우 (1인칭 관점) */
+.post-body .me{border:1px dashed var(--accent);border-radius:12px;padding:14px 18px;margin:1.6em 0;font-size:15.5px;color:var(--ink)}
+.post-body .me b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+/* 대표 사진 */
+.post-body figure.cover{margin:0 0 1.4em}
+.post-body figure.cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.post-body figure.cover figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+/* 본문 이미지 */
+.post-body figure.img{margin:1.4em 0}
+.post-body figure.img img{width:100%;max-height:520px;object-fit:cover;border-radius:12px}
+.post-body figure.img figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+/* 용어 설명 드롭박스 */
+.post-body details.term{border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin:.9em 0;padding:0}
+.post-body details.term summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:14.5px;list-style:none;display:flex;align-items:center;gap:8px}
+.post-body details.term summary::before{content:"?";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;flex:0 0 auto}
+.post-body details.term summary::-webkit-details-marker{display:none}
+.post-body details.term[open] summary{border-bottom:1px solid var(--line)}
+.post-body details.term p{margin:0;padding:10px 14px 12px;font-size:14.5px;color:var(--ink2)}
+/* 더 깊이 */
+.post-body .deeper{border:1px solid var(--line);border-left:4px solid var(--ink2);border-radius:0 12px 12px 0;padding:14px 18px;margin:1.6em 0;background:var(--bg)}
+.post-body .deeper b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
+.post-body .deeper ul{margin:0;padding-left:1.2em}
+.post-body .deeper li{margin-bottom:.45em}
+
+/* 댓글 */
+.comments{margin-top:36px}
+.comments h4{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 10px}
+#comment-post-message{margin-top:20px}
+
+/* 사이드바 */
+.sidebar .widget{margin:0 0 30px}
+.sidebar .widget h2{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li{margin:0}
+/* 검색 */
+.BlogSearch table,.BlogSearch tbody{display:block;width:100%}
+.BlogSearch tr{display:flex;gap:6px;align-items:center}
+.BlogSearch td{display:block;padding:0;border:0}
+.BlogSearch td.gsc-input{flex:1}
+.BlogSearch input.gsc-input{width:100%;height:40px;font:inherit;font-size:14px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);outline:none;margin:0}
+.BlogSearch input.gsc-input:focus{border-color:var(--accent)}
+.BlogSearch input.gsc-search-button{height:40px;font:inherit;font-size:13px;font-weight:700;padding:0 14px;border:0;border-radius:10px;background:var(--accent);color:#fff;cursor:pointer;margin:0}
+/* 카테고리(라벨) → 칩 */
+.sidebar .Label ul{display:flex;flex-wrap:wrap;gap:8px}
+.sidebar .Label li a{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.sidebar .Label li a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.sidebar .Label li span{font-size:12px;color:var(--muted);margin-left:2px}
+/* 월별 보관함 → 평평한 목록 */
+.sidebar .BlogArchive .toggle,.sidebar .BlogArchive ul.posts{display:none}
+.sidebar .BlogArchive li.archivedate{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.sidebar .BlogArchive li.archivedate a{color:var(--ink2);font-weight:600}
+.sidebar .BlogArchive .post-count{color:var(--muted);font-size:12px;margin-left:4px}
+.sidebar .BlogArchive ul.hierarchy ul.hierarchy{padding-left:12px}
+/* 사이드바 소개 박스 */
+.side-about{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:14px;color:var(--ink2);margin-bottom:30px}
+.side-about strong{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+
+/* 푸터 */
+.site-footer{border-top:1px solid var(--line);background:var(--bg2);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+.site-footer .PageList ul{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.site-footer .PageList a{color:var(--ink2);font-weight:600}
+.footer-note{margin:0 0 10px;max-width:60ch}
+.footer-meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12px;color:var(--muted)}
+.footer-meta .section,.footer-meta .widget,.footer-meta .widget-content,.footer-meta h3{display:inline;margin:0;font-size:12px;font-weight:400;text-align:left!important}
+.footer-meta .widget{margin-right:16px}
+.footer-meta a{color:var(--muted)}
+
+.preview-bar{background:#FFF4D6;color:#5B4500;font-size:13px;line-height:1.5;padding:8px 16px;text-align:center}
+</style></head>
+<body class="item-view"><div style="position:sticky;top:0;z-index:9;background:#E8F5EE;padding:10px 16px;text-align:center">
+<button id="cp" style="font-size:16px;padding:10px 18px;border-radius:8px;border:0;background:#0a7d45;color:#fff">📋 전체 복사</button>
+<span id="cpok" style="margin-left:8px;font-size:14px"></span>
+<textarea id="cpt" readonly style="position:absolute;left:-9999px">✍️ 내 경험 넣기 — 사실일 때만 체크
+
+🎯 이번 글의 목적
+
+외국인 근로자를 위해 2026년 귀속 연말정산에서 지금(12월) 바로 할 수 있는 행동(미리보기 서비스, 일괄제공 동의)과 19% 단일세율 선택 기준, 새로 넓어진 주택마련저축 공제, 외국인 기술자 감면의 현재 적용 범위를 설명한다.
+
+🧭 주요 토픽·전할 내용
+
+- 연말정산 미리보기 서비스 마감일(12월 18일)과 확인 방법
+- 일괄제공 동의 및 회사 명단 등록 일정(2027년 1월)
+- 19% 단일세율 vs 종합소득세 기본세율, 어느 쪽이 유리한지 판단 기준
+- 주택마련저축 소득공제가 배우자까지 넓어진 조건
+- 외국인 기술자 소득세 감면이 신규 입국자에게는 더 이상 적용되지 않는다는 점
+
+🙋 내 경험을 넣을 질문 5개
+
+자리마다 실제로 맞는 문장 하나에만 체크하세요. 체크하지 않은 자리는 글에서 빠져요.
+직접 쓰려면 PR에 댓글로 편하게 남기세요(명령어 필요 없음). 알맞은 자리에 다듬어 넣은 뒤 게시될 글의 한글 전문을 댓글로 보내요. 읽고 「실행해줘」라고 하면 게시돼요. 답은 댓글 하나에 모아 주세요.
+
+자리 1 · 연말정산 미리보기 서비스로 예상 환급액이나 추가납부액을 확인해 보신 적 있어요? 실제로 얼마가 나왔어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 2 · 2월 급여에서 연말정산 때문에 생각보다 많이 빠져나간 적 있어요? 그게 뭐 때문이었는지 나중에 알아내셨어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 3 · 19% 단일세율과 종합소득세 기본세율, 직접 혹은 주변에서 둘 다 계산해 비교해 본 적 있어요? 어느 쪽이 더 유리했어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 4 · 홈택스에서 외국인 근로자로 일괄제공 동의나 공제 자료를 직접 올려 보신 적 있어요? 그때 뭐가 제일 헷갈렸어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 5 · 연말정산 서류 준비하다가 놓칠 뻔한 공제나 서류, 있었어요? 어떻게 알아채셨어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)</textarea></div>
+<script>document.getElementById("cp").onclick=function(){var t=document.getElementById("cpt"),ok=document.getElementById("cpok");
+function done(){ok.textContent="복사됐어요"}function old(){t.select();t.setSelectionRange(0,t.value.length);document.execCommand("copy");done()}
+if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(done,old)}else{old()}}</script><div class="preview-bar">Preview (private draft). Merging the PR publishes it.</div>
+<header class="site-header"><div class="wrap"><div id="header"><div class="titlewrapper"><h1>Korea with Binibi</h1></div></div></div></header>
+<div class="wrap"><div class="layout" style="grid-template-columns:minmax(0,1fr)"><main><div class="blog-posts"><div class="post-outer">
+<h3 class="post-title">Korea&#x27;s Year-End Tax Settlement for Foreign Workers</h3><div class="post-body"><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" width="1200" height="675" loading="lazy"/><p class="deck">A Seoul CPA on the 19% flat-rate choice, the Dec. 18 preview deadline, and the housing deduction that just got easier for foreign workers to claim.</p><div class="tldr"><b>Quick answer</b><ul>
+<li><b>Run the preview now, not later</b>: the National Tax Service's estimate tool closes Dec. 18, and it is the easiest way to see a number before the real data locks in.</li>
+<li><b>You get the same system as Korean employees, plus one extra choice</b>: the 19% flat rate instead of the regular brackets, which only pays off once your real deductions are smaller than what you would give up by taking it.</li>
+<li><b>Mark Jan 19, 2027</b>: <u>confirm your bulk-data consent on Hometax by then</u>, or your employer will not have your simplified receipts in time.</li>
+</ul></div><!--more--><figure class="cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="The National Tax Service headquarters building in Sejong, the agency that runs yeonmaljeongsan" width="1200" height="725" loading="lazy"/><figcaption>The National Tax Service headquarters building in Sejong, the agency that runs yeonmaljeongsan · Photo: <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg" rel="nofollow">Minseong Kim</a> / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure><p>Ever opened your February pay stub expecting the usual number and found a chunk taken out instead of a refund landing in your account? That is yeonmaljeongsan (연말정산), Korea's year-end tax settlement, and it lands on every employee at a Korean company the same way, in the same month. Foreign workers go through the identical reckoning, plus one extra decision that catches a lot of first-timers off guard once someone finally explains it to them.</p>
+<div class="kv">
+<div><b>Dec. 18</b><span>⏰ last day of this year's preview window</span><i>open since Oct. 28</i></div>
+<div><b>Jan 19, 2027</b><span>📝 deadline to confirm consent on Hometax</span><i>for bulk data provision to your employer</i></div>
+<div><b>19%</b><span>💰 flat tax rate option</span><i>up to 20 years from your first year working in Korea</i></div>
+<div><b>₩3,000,000</b><span>🏠 housing savings deduction cap</span><i>about $2,220 at Dec. 16's rate</i></div>
+</div>
+
+
+
+<h2>⏰ What's due this month, and what's due in January</h2>
+<p><strong>The National Tax Service's own Dec. 2 notice sets three dates that matter more than anything written back in January.</strong> Companies have until Jan 14, 2027 to register or correct their employee list for bulk data provision; employees, and any dependents they are claiming, have until Jan 19, 2027 to confirm that consent on Hometax or mobile Hometax; the agency then hands the finished files to companies between Jan 20 and 22, with an extra day or two possible if the volume runs heavy that year.</p>
+<details class="term"><summary>What is Hometax (홈택스)?</summary><p>The National Tax Service's own online portal for nearly everything tax-related in Korea: filing, checking withholding, downloading receipts, and giving consent for your employer to pull your simplified data automatically. A foreign registration number works the same way a Korean resident number does to log in.</p></details>
+
+<p>There is a dry run worth using before any of that. The <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148974171">National Tax Service's year-end tax settlement preview service</a> opened Oct. 28 and stays open through Dec. 18, using the year's real numbers so far.</p>
+<p>Anyone with 2026 wage income can check an estimated refund or extra payment, see what a credit card's deduction is actually worth, and look up category-by-category tax-saving tips. Find it inside Hometax under 장려금·연말정산·기부금, then 편리한 연말정산, then 연말정산 미리보기, not a general search box.</p>
+<details class="term"><summary>What is "일괄제공 동의" (bulk-data consent)?</summary><p>A one-time opt-in on Hometax that lets your employer pull your simplified tax receipts straight from the National Tax Service, instead of you downloading and handing over a stack of PDFs yourself. You still have to say yes to it every year, and the clock on saying yes closes well before the settlement itself does.</p></details>
+
+<table>
+<thead>
+<tr>
+<th>Who</th>
+<th>Does what</th>
+<th style="text-align: right;">By when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You, right now</td>
+<td>Run the year-end settlement preview for an estimate</td>
+<td style="text-align: right;">Dec. 18, 2026</td>
+</tr>
+<tr>
+<td>Your employer</td>
+<td>Registers or updates its bulk-provision employee list</td>
+<td style="text-align: right;">Jan 14, 2027</td>
+</tr>
+<tr>
+<td>You (and dependents you claim)</td>
+<td>Confirm consent to bulk data provision on Hometax</td>
+<td style="text-align: right;">Jan 19, 2027</td>
+</tr>
+<tr>
+<td>National Tax Service</td>
+<td>Delivers the finished simplified-data files to companies</td>
+<td style="text-align: right;">Jan 20-22, 2027</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">Dates from the National Tax Service's Dec. 2, 2026 bulk-provision notice and its Oct. 23, 2026 preview-service release.</p>
+
+<figure class="img"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/YeongdongTax.jpg/1280px-YeongdongTax.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="The Yeongdong district tax office building in Seoul, photographed in 2024" width="1200" height="675" loading="lazy"/><figcaption>The Yeongdong district tax office building in Seoul, photographed in 2024 · Photo: <a href="https://commons.wikimedia.org/wiki/File:YeongdongTax.jpg" rel="nofollow">Dittwjfsdgkvkdjg</a> / Wikimedia Commons (CC BY-SA 3.0)</figcaption></figure>
+
+<h2>💰 19% flat rate vs. the regular brackets: which wins?</h2>
+<p><strong>Pick the flat 19% rate only if your paperwork is thin; pick the regular brackets once your deductions add up.</strong> Foreign workers can choose a flat 19% income tax rate instead of Korea's progressive brackets, starting the tax year they first worked in Korea and continuing for up to 20 years after that, as long as they do not own 30% or more of the company that employs them.</p>
+<p>Picture the two paths at the same February fork. One path is a single toll: 19% of everything you earned, no exceptions either way. The other is the ladder Korean coworkers climb every year, where a dependent, a long-term savings account or a transit card quietly lowers the toll a little further down.</p>
+<p>Take the flat rate and every one of those exits closes at once, since choosing it switches off every non-taxable item and deduction, plus any exemption or tax credit, under the Income Tax Act and the Restriction of Special Taxation Act. <em>The real question is not which rate looks smaller on paper; it is whether your actual deductions already push your effective rate under 19% once you add them up.</em></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>19% flat rate</th>
+<th>Regular brackets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deductions, exemptions, credits</td>
+<td>None apply</td>
+<td>All standard items apply, same as a Korean employee's</td>
+</tr>
+<tr>
+<td>Eligibility window</td>
+<td>First Korean work-year, then 20 more</td>
+<td>No time limit</td>
+</tr>
+<tr>
+<td>Excluded if…</td>
+<td>you own 30%+ of your employer</td>
+<td>not applicable</td>
+</tr>
+<tr>
+<td>Pick this if…</td>
+<td>few deductions, mostly plain salary</td>
+<td>dependents or savings deductions add up</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">The flat rate was 19% for the 2025 tax year settled in early 2026 and remains the figure in the National Tax Service's current notice; check Hometax before you file in case the rate changes for 2026 pay.</p>
+
+<h2>🏠 The housing deduction, and who's still excluded</h2>
+<p><strong>A foreign worker's spouse can now claim the housing savings deduction, not only the household head.</strong> Starting with 2025 pay settled in February 2026, the National Tax Service widened its long-term housing savings income deduction so a household head's spouse, not just the head, can deduct 40% of what they paid into a qualifying housing savings account that year, up to ₩3,000,000, about $2,220, with two conditions: total annual salary of ₩70,000,000 or less, and the spouse does not already own a home.</p>
+<p>That is a real loosening, not a full opening. Until the 2024 tax year, foreign workers were flatly ineligible for this deduction, and one older limit still stands regardless of this year's change: a foreigner who cannot be registered as head of household under Korea's Resident Registration Act loses access to it even while otherwise counting as a tax resident. Check your registration status on Hometax before counting on the deduction.</p>
+<figure class="img"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Apartment_Daechi-dong_Seoul_Korea_001.jpg/1280px-Apartment_Daechi-dong_Seoul_Korea_001.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="An apartment complex in Daechi-dong, Gangnam-gu, the kind of housing a long-term savings deduction is meant to help pay toward" width="1200" height="1793" loading="lazy"/><figcaption>An apartment complex in Daechi-dong, Gangnam-gu, the kind of housing a long-term savings deduction is meant to help pay toward · Photo: <a href="https://commons.wikimedia.org/wiki/File:Apartment_Daechi-dong_Seoul_Korea_001.jpg" rel="nofollow">Gapo(talk / Contributions) at the Korean Wikipedia</a> / Wikimedia Commons (Public domain)</figcaption></figure>
+
+<p>The settlement itself does not bend for nationality or how long you have been here, either. It applies "irrespective of nationality or length of stay," and once you are in the system, the deduction items and the calculation method are the same as any Korean coworker's, bracket for bracket. About 610,000 foreign workers went through this for the 2023 tax year, up from 540,000 the year before that and 510,000 the year before that, so the headcount only grows.</p>
+<p>One older tax break is quietly closed to most new arrivals, though. Foreign engineers can get a 50% reduction on Korean-source earned income for up to 10 years, but Invest Korea's own current guidance limits that to workers whose first day on a Korean job fell on or before Dec. 31, 2023, so anyone starting fresh now should not assume it applies without checking the law directly.</p>
+<div class="me"><b>My take</b>
+I am a CPA who also codes, so I do not take "19% sounds simple" at face value any more than I would trust a flat corporate rate without running the actual numbers first. If your Korean-sourced salary already sits in the lower brackets once ordinary deductions stack up, the flat rate usually loses, not wins. Run both ways before Jan 19, not after the number is already fixed for the year.
+</div>
+
+<p>A surprise balance due in February stings, but it is rarely a mistake made that month. It is almost always last year's deductions catching up with a year of withholding that assumed less. If one thing from all of this is worth doing today, it is the preview on Hometax before the window shuts tomorrow; after that, the only moves left are chasing paperwork instead of reading a number.</p>
+<p class="notice">Prices and hours were checked on 2026-12-17; they change, so double-check before you go.</p>
+<div class="next"><b>Read next</b><ul><li><a href="https://korea-by-numbers.blogspot.com/2026/10/does-your-foreign-card-work-in-korea.html">Does Your Foreign Card Work in Korea? When You Need Cash</a></li><li><a href="https://korea-by-numbers.blogspot.com/2026/12/what-seoul-office-lunch-really-costs-by.html">What a Seoul Office Lunch Really Costs, by Neighborhood</a></li></ul></div>
+
+<h2>Sources</h2>
+<ul>
+<li>[official] <a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1356610">National Tax Service, Dec. 2, 2026 notice on bulk-provision scheduling (registration and consent deadlines, plus data-delivery dates)</a></li>
+<li>[official] <a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1347723">National Tax Service, notice on the 19% flat tax rate for foreign workers (eligibility window, exclusions, effect of choosing it)</a></li>
+<li>[official] <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148974171">Korea.kr policy briefing, Oct. 23, 2026 (year-end tax settlement preview service dates and features)</a></li>
+<li>[official] <a href="https://www.investkorea.org/ik-kr/cntnts/i-167/web.do">Invest Korea, foreign engineer income tax reduction guidance (50% rate, 10-year window, Dec. 31, 2023 cutoff)</a></li>
+<li>[press] <a href="https://www.koreatimes.co.kr/amp/economy/20260107/tax-agency-urges-foreign-workers-to-take-advantage-of-exclusive-benefits-for-year-end-tax-filing">The Korea Times, "Tax agency urges foreign workers to take advantage of exclusive benefits for year-end tax filing" (Jan 7, 2026)</a></li>
+<li>[press] <a href="https://www.koreatimes.co.kr/www/nation/2025/01/488_389793.html">The Korea Times, "Time for foreign workers to file year-end taxes" (Jan 6, 2025)</a></li>
+<li>[press] <a href="https://view.asiae.co.kr/en/article/2026010709522291133">Asia Economy (Asiae), housing savings income deduction expansion for foreign workers (Jan 7, 2026)</a></li>
+<li>[press] <a href="https://www.asiae.co.kr/en/article/2025010609315629338">Asia Economy (Asiae), 2024 year-end tax settlement deadline and penalty warning for foreign workers (Jan 6, 2025)</a></li>
+<li>[press] <a href="https://www.newsis.com/view/NISX20250106_0003021657">Newsis, foreign-worker year-end settlement headcount by year (Jan 6, 2025)</a></li>
+<li>[other] <a href="https://api.frankfurter.dev/v1/latest?from=USD&amp;to=KRW">Frankfurter exchange-rate API, USD/KRW reference rate, Dec. 16, 2026</a></li>
+</ul><div class="author"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@cb92786aa04eedf1a1dc56e668e2da27bfc78cac/author-la-480.jpg" alt="Illustration of Binibi, the author (AI-drawn)" width="96" height="128"/><div><b>Binibi</b><p>A Korean living in Seoul who checks the timetable before trusting the brochure.</p><p class="how">Drafted and researched with AI help, checked against the sources, then read and approved by me before it goes up.</p></div></div><!--post:2026-12-17-korea-year-end-tax-settlement-foreign-workers--></div>
+</div></div></main></div></div></body></html>
