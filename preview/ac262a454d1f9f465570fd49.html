@@ -1,0 +1,407 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Hwacheon Sancheoneo Ice Festival 2027, by the Numbers</title>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/*
+-----------------------------------------------
+Korea with Binibi theme (from 비니비의 이것저것노트 v3)
+본문 + 오른쪽 사이드바(검색·카테고리·월별), 카드 목록에 날짜·라벨, 다크 모드 자동
+Blogger가 자동 삽입하는 부품(검색·라벨·보관함·추천글·프로필·Attribution·신고)의 자리를 전부 명시
+----------------------------------------------- */
+:root{
+  --bg:#FFFFFF; --bg2:#F5F7F9; --line:#E4E8EC;
+  --ink:#141A21; --ink2:#4B5563; --muted:#8A94A0;
+  --accent:#1F5AF6; --accent-soft:#E8EEFF;
+  --notice-bg:#FFF7E6; --notice-line:#F0C36D;
+  --radius:14px; --wrap:1080px; --side:280px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0F1317; --bg2:#171C22; --line:#242B33;
+    --ink:#E8ECF0; --ink2:#B4BCC6; --muted:#7C8794;
+    --accent:#6C9BFF; --accent-soft:#1B2740;
+    --notice-bg:#2A2416; --notice-line:#7A5E1E;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.85;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+img{max-width:100%;height:auto;border-radius:10px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+
+/* Blogger 기본 요소 정리 */
+.navbar,#navbar,.blogger-clickTrap{display:none!important}
+body{padding-top:0!important}
+.section,.widget{margin:0}
+.widget h2{display:none}
+.post-header,.post-footer-line-3,.post-location,.post-icons,.post-share-buttons,.feed-links,.post-timestamp{display:none}
+.hidden-widgets{display:none}
+
+/* 헤더 */
+.site-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+#header{flex:0 0 auto}
+#header .titlewrapper h1,#header .titlewrapper h1 a{margin:0;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);line-height:1;display:inline-flex;align-items:center;gap:8px}
+#header .titlewrapper h1::before{content:"";width:26px;height:26px;border-radius:7px;background:url('https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@main/icon-en2-180.png') center/cover no-repeat;display:inline-block;flex:none}
+#header .descriptionwrapper{display:none}
+.site-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{white-space:nowrap;font-size:14px;font-weight:600;color:var(--ink2);padding:8px 12px;border-radius:999px}
+.site-nav a:hover{background:var(--bg2);text-decoration:none;color:var(--ink)}
+
+/* 홈 히어로 */
+.hero{padding:48px 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.hero .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.hero h2{margin:0 0 10px;font-size:34px;line-height:1.2;font-weight:800;letter-spacing:-0.035em}
+.hero p{margin:0 0 22px;color:var(--ink2);font-size:16px;max-width:56ch}
+@media (max-width:600px){.hero{padding:30px 0 6px}.hero h2{font-size:26px}}
+
+/* 2단 레이아웃 */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) var(--side);gap:48px;padding:16px 0 56px}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:32px}}
+body.item-view .layout{grid-template-columns:minmax(0,1fr) var(--side)}
+@media (max-width:900px){body.item-view .layout{grid-template-columns:minmax(0,1fr)}}
+.layout>*{min-width:0}
+.post-body img,.post-body svg,.post-body iframe{max-width:100%;height:auto}
+
+/* 목록: 날짜 라벨 + 카드 */
+h2.date-header{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin:26px 0 8px;text-transform:uppercase}
+.date-outer:first-child h2.date-header{margin-top:6px}
+.blog-posts .post-outer{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:0 0 14px;transition:transform .15s ease,border-color .15s ease}
+.blog-posts .post-outer:hover{transform:translateY(-2px);border-color:var(--accent)}
+.post-title{margin:0 0 8px;font-size:22px;line-height:1.35;font-weight:800;letter-spacing:-0.02em}
+.post-title a{color:var(--ink)}
+.post-title a:hover{text-decoration:none;color:var(--accent)}
+.post-body{color:var(--ink2);font-size:16px}
+.jump-link{margin-top:10px}
+.jump-link a{font-weight:700;font-size:14px}
+.post-body img.thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:4px 0 14px}
+body.item-view .post-body img.thumb{display:none}
+.post-footer{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.post-footer-line{display:contents}
+.post-author{font-weight:600;color:var(--ink2)}
+.post-labels{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.post-labels a{background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:999px;font-weight:600;font-size:12px}
+.post-labels a:hover{text-decoration:none}
+.post-comment-link{margin-left:auto}
+.blog-pager{display:flex;justify-content:space-between;margin:28px 0 0;font-weight:600}
+.blog-pager .home-link{display:none}
+.status-msg-wrap{margin:28px 0 0;width:100%}
+.status-msg-body{position:static;padding:0;background:transparent;color:var(--muted);font-size:15px}
+.status-msg-border,.status-msg-bg{display:none}
+
+/* 글 페이지 */
+body.item-view .blog-posts .post-outer{background:transparent;border:0;padding:0;margin:0}
+body.item-view .blog-posts .post-outer:hover{transform:none}
+body.item-view h2.date-header{margin:34px 0 6px}
+body.item-view .post-title{font-size:34px;line-height:1.25;margin:0 0 22px}
+body.item-view .post-body{color:var(--ink);font-size:17.5px}
+.post-body p.deck{margin:0 0 18px;color:var(--ink2);font-size:17px;line-height:1.7}
+.blog-posts .post-body p.deck{margin:0}
+body.item-view .post-footer{border-top:1px solid var(--line);padding-top:16px;margin-top:36px}
+@media (max-width:600px){body.item-view .post-title{font-size:27px}}
+.post-body p{margin:0 0 1.15em}
+.post-body h2{font-size:22px;font-weight:800;letter-spacing:-0.02em;margin:2em 0 .7em;padding-left:14px;border-left:4px solid var(--accent);line-height:1.35}
+.post-body h3{font-size:19px;font-weight:700;margin:1.6em 0 .6em}
+.post-body ul,.post-body ol{padding-left:1.4em;margin:0 0 1.15em}
+.post-body li{margin-bottom:.35em}
+.post-body blockquote{margin:1.4em 0;padding:14px 18px;background:var(--bg2);border-left:4px solid var(--line);border-radius:0 10px 10px 0;color:var(--ink2)}
+.post-body table{width:100%;border-collapse:collapse;font-size:15px;margin:1.2em 0;display:block;overflow-x:auto}
+.post-body th,.post-body td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+@media (max-width:600px){.post-body table{font-size:14px}.post-body th,.post-body td{white-space:nowrap;padding:8px 10px}}
+.post-body th{background:var(--bg2);font-weight:700;white-space:nowrap}
+.post-body code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--bg2);padding:2px 6px;border-radius:6px}
+.post-body sup{font-size:11px;line-height:0;margin-left:2px}
+.post-body sup a{color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 5px;font-weight:600}
+.post-body sup a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+.post-body .notice{background:var(--notice-bg);border:1px solid var(--notice-line);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--ink2);margin:2em 0 0}
+.post-body hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+/* 강조 */
+.post-body strong{font-weight:800;color:var(--ink)}
+.post-body em{font-style:normal;color:var(--accent);font-weight:600}
+.post-body u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.post-body mark{background:var(--accent-soft);color:var(--ink);padding:0 4px;border-radius:3px}
+/* 핵심 숫자 타일 */
+.post-body .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 1.4em}
+.post-body .kv>div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.post-body .kv b{display:block;font-size:26px;font-weight:800;letter-spacing:-0.02em;line-height:1.1;color:var(--ink)}
+.post-body .kv span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+.post-body .kv i{font-style:normal;font-size:12px;font-weight:700;color:var(--accent)}
+/* 3줄 요약 */
+.post-body .tldr{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 1.6em;font-size:15.5px}
+.post-body .tldr>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.post-body .tldr ul{margin:0;padding-left:1.2em}
+.post-body .tldr li{margin-bottom:.3em}
+/* 차트 */
+.post-body figure.chart{margin:1.4em 0;padding:16px 16px 10px;background:var(--bg2);border:1px solid var(--line);border-radius:12px}
+.post-body figure.chart svg{display:block;width:100%;height:auto}
+.post-body figure.chart figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+/* 표 */
+.post-body table{border-radius:10px;border:1px solid var(--line)}
+.post-body td b{font-weight:800}
+.post-body .check{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:1.4em 0}
+.post-body .check>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .check ul{margin:0;padding-left:1.2em}
+.post-body .tldr li b,.post-body .check li b{color:var(--ink)}
+/* 자주 묻는 질문: 질문은 굵게, 답은 첫 마디가 결론 */
+.post-body .faq{border-top:1px solid var(--line);margin:2em 0 1.4em;padding-top:1em}
+.post-body .faq>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.post-body .faq dl{margin:0}
+.post-body .faq dt{font-weight:700;color:var(--ink);margin:1em 0 .3em;padding-left:1.6em;position:relative}
+.post-body .faq dt::before{content:'Q';position:absolute;left:0;color:var(--accent);font-weight:800}
+.post-body .faq dd{margin:0 0 .6em;padding-left:1.6em;color:var(--ink2)}
+/* 표 바로 아래 한 줄 캡션(출처·기준일) */
+.post-body p.table-note{font-size:13px;color:var(--muted);margin:-.6em 0 1.2em}
+/* 다음에 읽을 글: 손으로 고른 링크 2개 */
+.post-body .next{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:2em 0 1em}
+.post-body .next>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .next ul{margin:0;padding-left:1.1em}
+.post-body .next a{font-weight:700}
+/* 작성자 상자: 캐릭터 + 소개 + 이 글을 만드는 방법 */
+.post-body .author{display:flex;gap:14px;align-items:flex-start;background:var(--bg2);border-radius:14px;padding:16px 18px;margin:2.4em 0 0}
+.post-body .author img{width:96px;height:128px;border-radius:12px;object-fit:cover;flex:none;margin:0;border:0}
+.post-body .author b{display:block;color:var(--ink);font-size:16px}
+.post-body .author p{margin:.2em 0 0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
+.post-body .author p.how{font-size:13px;color:var(--muted);margin-top:.5em}
+/* 제 경우 (1인칭 관점) */
+.post-body .me{border:1px dashed var(--accent);border-radius:12px;padding:14px 18px;margin:1.6em 0;font-size:15.5px;color:var(--ink)}
+.post-body .me b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+/* 대표 사진 */
+.post-body figure.cover{margin:0 0 1.4em}
+.post-body figure.cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.post-body figure.cover figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+/* 본문 이미지 */
+.post-body figure.img{margin:1.4em 0}
+.post-body figure.img img{width:100%;max-height:520px;object-fit:cover;border-radius:12px}
+.post-body figure.img figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+/* 용어 설명 드롭박스 */
+.post-body details.term{border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin:.9em 0;padding:0}
+.post-body details.term summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:14.5px;list-style:none;display:flex;align-items:center;gap:8px}
+.post-body details.term summary::before{content:"?";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;flex:0 0 auto}
+.post-body details.term summary::-webkit-details-marker{display:none}
+.post-body details.term[open] summary{border-bottom:1px solid var(--line)}
+.post-body details.term p{margin:0;padding:10px 14px 12px;font-size:14.5px;color:var(--ink2)}
+/* 더 깊이 */
+.post-body .deeper{border:1px solid var(--line);border-left:4px solid var(--ink2);border-radius:0 12px 12px 0;padding:14px 18px;margin:1.6em 0;background:var(--bg)}
+.post-body .deeper b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
+.post-body .deeper ul{margin:0;padding-left:1.2em}
+.post-body .deeper li{margin-bottom:.45em}
+
+/* 댓글 */
+.comments{margin-top:36px}
+.comments h4{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 10px}
+#comment-post-message{margin-top:20px}
+
+/* 사이드바 */
+.sidebar .widget{margin:0 0 30px}
+.sidebar .widget h2{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li{margin:0}
+/* 검색 */
+.BlogSearch table,.BlogSearch tbody{display:block;width:100%}
+.BlogSearch tr{display:flex;gap:6px;align-items:center}
+.BlogSearch td{display:block;padding:0;border:0}
+.BlogSearch td.gsc-input{flex:1}
+.BlogSearch input.gsc-input{width:100%;height:40px;font:inherit;font-size:14px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);outline:none;margin:0}
+.BlogSearch input.gsc-input:focus{border-color:var(--accent)}
+.BlogSearch input.gsc-search-button{height:40px;font:inherit;font-size:13px;font-weight:700;padding:0 14px;border:0;border-radius:10px;background:var(--accent);color:#fff;cursor:pointer;margin:0}
+/* 카테고리(라벨) → 칩 */
+.sidebar .Label ul{display:flex;flex-wrap:wrap;gap:8px}
+.sidebar .Label li a{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.sidebar .Label li a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.sidebar .Label li span{font-size:12px;color:var(--muted);margin-left:2px}
+/* 월별 보관함 → 평평한 목록 */
+.sidebar .BlogArchive .toggle,.sidebar .BlogArchive ul.posts{display:none}
+.sidebar .BlogArchive li.archivedate{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.sidebar .BlogArchive li.archivedate a{color:var(--ink2);font-weight:600}
+.sidebar .BlogArchive .post-count{color:var(--muted);font-size:12px;margin-left:4px}
+.sidebar .BlogArchive ul.hierarchy ul.hierarchy{padding-left:12px}
+/* 사이드바 소개 박스 */
+.side-about{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:14px;color:var(--ink2);margin-bottom:30px}
+.side-about strong{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+
+/* 푸터 */
+.site-footer{border-top:1px solid var(--line);background:var(--bg2);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+.site-footer .PageList ul{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.site-footer .PageList a{color:var(--ink2);font-weight:600}
+.footer-note{margin:0 0 10px;max-width:60ch}
+.footer-meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12px;color:var(--muted)}
+.footer-meta .section,.footer-meta .widget,.footer-meta .widget-content,.footer-meta h3{display:inline;margin:0;font-size:12px;font-weight:400;text-align:left!important}
+.footer-meta .widget{margin-right:16px}
+.footer-meta a{color:var(--muted)}
+
+.preview-bar{background:#FFF4D6;color:#5B4500;font-size:13px;line-height:1.5;padding:8px 16px;text-align:center}
+</style></head>
+<body class="item-view"><div style="position:sticky;top:0;z-index:9;background:#E8F5EE;padding:10px 16px;text-align:center">
+<button id="cp" style="font-size:16px;padding:10px 18px;border-radius:8px;border:0;background:#0a7d45;color:#fff">📋 전체 복사</button>
+<span id="cpok" style="margin-left:8px;font-size:14px"></span>
+<textarea id="cpt" readonly style="position:absolute;left:-9999px">✍️ 내 경험 넣기 — 사실일 때만 체크
+
+🎯 이번 글의 목적
+
+2027년 화천 산천어축제의 정확한 일정과 입장료 인상 내용을 확인하고, 동서울에서 화천까지 가는 실제 교통편(요금·소요시간)을 안내해 독자가 겨울 여행을 계획하도록 돕는다.
+
+🧭 주요 토픽·전할 내용
+
+- 정확한 축제 기간(2027년 1월 9일~31일)과 운영 시간
+- 동서울종합터미널↔화천 시외버스 요금과 소요시간
+- 2027년 입장료 인상(1만5천원→2만5천원)과 환급 구조
+- 축제에서 실제로 할 수 있는 체험(얼음낚시, 맨손잡기, 썰매, 얼음조각)과 혼잡도
+
+🙋 내 경험을 넣을 질문 5개
+
+자리마다 실제로 맞는 문장 하나에만 체크하세요. 체크하지 않은 자리는 글에서 빠져요.
+직접 쓰려면 PR에 댓글로 편하게 남기세요(명령어 필요 없음). 알맞은 자리에 다듬어 넣은 뒤 게시될 글의 한글 전문을 댓글로 보내요. 읽고 「실행해줘」라고 하면 게시돼요. 답은 댓글 하나에 모아 주세요.
+
+자리 1 · 화천 산천어축제처럼 먼 겨울 축제에 가려고 긴 시외버스를 타 보신 적 있어요? 편도 몇 시간 걸렸어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 2 · 입장료를 내고 그중 일부를 상품권으로 돌려받는 축제, 직접 겪어보셨어요? 그 상품권은 다 쓰셨어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 3 · 얼음 위에서 직접 물고기를 잡아보신 적 있어요? 뭘 잡았고, 손이 얼마나 시렸어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 4 · 주말에 백만 명 넘게 몰리는 한국 축제에 가보셨어요? 실제로 얼마나 붐볐어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 5 · 겨울 축제에 가서 가장 기억에 남는 순간이 있다면요? 뭘 보거나 듣거나 느꼈어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)</textarea></div>
+<script>document.getElementById("cp").onclick=function(){var t=document.getElementById("cpt"),ok=document.getElementById("cpok");
+function done(){ok.textContent="복사됐어요"}function old(){t.select();t.setSelectionRange(0,t.value.length);document.execCommand("copy");done()}
+if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(done,old)}else{old()}}</script><div class="preview-bar">Preview (private draft). Merging the PR publishes it.</div>
+<header class="site-header"><div class="wrap"><div id="header"><div class="titlewrapper"><h1>Korea with Binibi</h1></div></div></div></header>
+<div class="wrap"><div class="layout" style="grid-template-columns:minmax(0,1fr)"><main><div class="blog-posts"><div class="post-outer">
+<h3 class="post-title">Hwacheon Sancheoneo Ice Festival 2027, by the Numbers</h3><div class="post-body"><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg/1280px-Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" width="1200" height="675" loading="lazy"/><p class="deck">The 2027 festival runs Jan 9-31. The bus from Seoul costs ₩18,900 and takes 3h23m, and the ticket price is about to jump from ₩15,000 to ₩25,000.</p><div class="tldr"><b>Quick answer</b><ul>
+<li><b>Dates are set</b>: the 2027 festival runs Saturday, January 9 through Sunday, January 31, a 23-day run on the frozen Hwacheoncheon Stream.</li>
+<li><b>No train reaches Hwacheon</b>: the only way in without a car is the intercity bus from Dong-Seoul Bus Terminal, ₩18,900 one-way and about 3 hours 23 minutes.</li>
+<li><b>The ticket is getting more expensive</b>: the adult fee is set to rise from ₩15,000 to ₩25,000, so <u>go on a weekday if you can</u>, before the crowd and the fee hike both peak together.</li>
+</ul></div><!--more--><figure class="cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg/1280px-Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="An aerial view of the festival&#x27;s main fishing field: thousands of visitors kneeling over rows of ice-fishing holes on the frozen Hwacheoncheon Stream, snowy mountains behind" width="1200" height="800" loading="lazy"/><figcaption>An aerial view of the festival&#x27;s main fishing field: thousands of visitors kneeling over rows of ice-fishing holes on the frozen Hwacheoncheon Stream, snowy mountains behind · Photo: <a href="https://commons.wikimedia.org/wiki/File:Hwacheon_Sancheoneo_Ice_Festival_01_(52620586388).jpg" rel="nofollow">Republic of  Korea from Seoul, Republic of Korea</a> / Wikimedia Commons (CC BY-SA 2.0)</figcaption></figure><p>By eight in the morning the ice on the Hwacheoncheon Stream disappears under people. Thousands of them kneel in neat rows over hand-drilled holes, breath fogging in the cold, waiting for a flash of silver to come up through the ice. The mountains past the tree line are still carrying last night's snow, and two holes down someone shouts when a line finally goes tight. This is Gangwon-do in January, the one month a frozen river becomes the busiest fishing spot in the country, and it comes back for a 24th year.</p>
+<details class="term"><summary>What is sancheoneo (산천어)?</summary><p>A landlocked form of cherry salmon that lives its whole life in a river instead of swimming out to sea. Hwacheon stocks its frozen stream with them every winter so that visitors with no fishing experience can still pull one up through a hole in the ice.</p></details>
+
+
+
+<h2>🚌 When is it, and how do you get there?</h2>
+<p><strong>The 2027 Hwacheon Sancheoneo Ice Festival runs January 9 to January 31, 09:00-18:00 with night fishing from 18:00-21:00, on the frozen Hwacheoncheon Stream in Hwacheon-eup, Gangwon-do</strong>. A couple of English travel pages give the festival an extra day or two past that, but a tourism database relaying the official schedule and <a href="https://mbiz.heraldcorp.com/article/10967520">Herald Business's report</a> both land on January 31 as the close, so that's the date to plan around. The county's own preview starts before the gates do: a lighting ceremony on Seondeung Street and the opening of the indoor ice sculpture plaza are set for December 26, 2026, and a briefing for foreign correspondents in Seoul is scheduled for December 22.</p>
+<p><strong>Take the intercity bus from Dong-Seoul Bus Terminal; Hwacheon has no train station.</strong> Eight buses a day run each direction, the fare is ₩18,900 and the ride takes about 3 hours 23 minutes. The first bus out leaves Dong-Seoul at 06:45 and the last at 18:10; coming back, the first leaves Hwacheon at 07:40 and the last at 19:30. Run the earliest and latest departures and the math works out to roughly nine hours on the ground, which is enough for a full day at the festival without staying overnight.</p>
+<figure class="img"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@dcd5dae2cd2e8795170d28528d610de6ed9efab4/illus/ai-10e7175e.jpg" alt="An intercity bus at a small-town terminal, the kind that runs out to Gangwon-do in winter" width="1200" height="675" loading="lazy"/><figcaption>An intercity bus at a small-town terminal, the kind that runs out to Gangwon-do in winter · Illustration (AI-generated)</figcaption></figure>
+
+<table>
+<thead>
+<tr>
+<th>Direction</th>
+<th>First bus</th>
+<th>Last bus</th>
+<th style="text-align: right;">Fare</th>
+<th>Travel time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dong-Seoul → Hwacheon</td>
+<td>06:45</td>
+<td>18:10</td>
+<td style="text-align: right;">₩18,900</td>
+<td>about 3h23m</td>
+</tr>
+<tr>
+<td>Hwacheon → Dong-Seoul</td>
+<td>07:40</td>
+<td>19:30</td>
+<td style="text-align: right;">₩18,900</td>
+<td>about 3h23m</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">Eight departures a day each way. Aggregated from a national bus-schedule site, not the terminal's own page, so confirm the exact time with the terminal before you book.</p>
+
+<h2>🎟️ What does the ₩25,000 ticket actually cost you?</h2>
+<p><strong>Hwacheon County is raising the ice-fishing zone's entry fee from ₩15,000 to ₩25,000 for 2027, but most of the jump comes back to you.</strong> Think of it less like a ticket price and more like a deposit: pay ₩25,000 at the gate, and the county hands back ₩15,000 of it as a voucher, alternating a Hwacheon Sarang gift certificate one day and an agricultural-product exchange voucher the next. Do the subtraction and a day at the fishing zone nets out to about ₩10,000, roughly what adults already paid for the 2026 season. Elementary-age kids paid ₩10,000 in 2026 and younger children went in free with a guardian; the 2027 child rate wasn't confirmed anywhere we checked.</p>
+<details class="term"><summary>What is a Hwacheon Sarang gift certificate (화천사랑상품권)?</summary><p>A local-currency voucher spendable only at shops and markets inside Hwacheon County. Handing part of the entry fee back this way is meant to keep festival spending in the county instead of leaking out with day-trippers.</p></details>
+
+<p>Night fishing runs on top of the day rate and comes with its own prize money: a daily photo contest pays ₩100,000, and the biggest-fish contest pays ₩500,000 for first place and ₩200,000 for second. A separate lure-fishing contest runs Saturday mornings and afternoons, with ₩300,000 for first place and ₩100,000 for second.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th style="text-align: right;">Cost</th>
+<th style="text-align: right;">USD (~₩1,330/$1)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Round-trip bus, Dong-Seoul ↔ Hwacheon</td>
+<td style="text-align: right;">₩37,800</td>
+<td style="text-align: right;">$28.42</td>
+</tr>
+<tr>
+<td>Ice-fishing zone entry, 2026 season</td>
+<td style="text-align: right;">₩15,000</td>
+<td style="text-align: right;">$11.28</td>
+</tr>
+<tr>
+<td>Ice-fishing zone entry, 2027 (net after voucher refund)</td>
+<td style="text-align: right;">about ₩10,000</td>
+<td style="text-align: right;">$7.52</td>
+</tr>
+<tr>
+<td>One meal (Seoul-wide average, bowl of kalguksu, as of Apr 2026)</td>
+<td style="text-align: right;">₩10,038</td>
+<td style="text-align: right;">$7.55</td>
+</tr>
+<tr>
+<td>One coffee (Starbucks Americano, since Jan 2025)</td>
+<td style="text-align: right;">₩4,700</td>
+<td style="text-align: right;">$3.53</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">USD at about ₩1,330/$1, the week of Dec 14, 2026. Meal and coffee are Seoul-wide reference prices, not festival prices, since no food-stall menu is published online. Checked 2026-12-21.</p>
+
+<h2>❄️ What do you actually do there, and how crowded does it get?</h2>
+<p><strong>Beyond the fishing itself, the festival runs bare-hand catching in a separate pool, sledding on a frozen slope, an ice bobsled run, an indoor ice-sculpture plaza, and a nightly light display on Seondeung Street</strong>. There's a dedicated fishing and rest area set aside for foreign visitors, plus a replica of Finland's Santa Post Office at Eolgomi Castle for anyone chasing a winter photo that isn't a fishing hole.</p>
+<figure class="img"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg/1280px-Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Rows of ice-fishing holes stretch across the frozen stream, each one with its own cluster of visitors waiting for a bite" width="1200" height="800" loading="lazy"/><figcaption>Rows of ice-fishing holes stretch across the frozen stream, each one with its own cluster of visitors waiting for a bite · Photo: <a href="https://commons.wikimedia.org/wiki/File:Hwacheon_Sancheoneo_Ice_Festival_01_(52620586388).jpg" rel="nofollow">Republic of  Korea from Seoul, Republic of Korea</a> / Wikimedia Commons (CC BY-SA 2.0)</figcaption></figure>
+
+<p>The 2025 festival set a record with over 1.86 million visitors, beating the previous record of 1.84 million set in 2019, and foreign visitor numbers climbed to 122,000 from 85,000 the year before. CNN named it one of its Seven Wonders of Winter back in 2011, and Hwacheon still leans on that line in its own promotion today.</p>
+<p><em>A Seoul-based travel blog notes that weekend fishing slots can sell out through advance booking, while weekday spots are usually walk-in only</em>. Nobody we checked publishes a crowd count by day of the week, so the safer read is to treat any Saturday in the last two weeks of January as the festival at its fullest, and a weekday morning as the version with room to actually fish.</p>
+<div class="deeper"><b>Go deeper</b><ul>
+<li><b>If you have one more day</b> Hwacheon sits about 25 km south of the inter-Korean border, close enough that a DMZ-area side trip is a real option if you're already out this far.</li>
+<li><b>What locals argue about</b> Whether the fee hike to ₩25,000 is a fair trade for bigger vouchers, or just a price increase with extra paperwork attached.</li>
+<li><b>Watch for</b> an official fee and reservation announcement closer to January; the ₩25,000 figure is still a county proposal, not a published ticket price, as of this writing.</li>
+</ul></div>
+
+<div class="faq"><b>FAQ</b><dl>
+<dt>Can you do Hwacheon as a day trip, with room to spare?</dt>
+<dd>Yes, the timetable leaves slack either way. Treat the evening departure as a hard deadline rather than a target, though: once it pulls out of that small terminal, nothing else runs until morning, so wrap up your last fishing session well before you think you need to.</dd>
+<dt>What's something most visitors never hear about?</dt>
+<dd>A zipline strung across the frozen river, and a live on-site radio broadcast of stories, music and talk segments woven into each day's program. Neither gets much mention outside Korean coverage of the festival, and neither needs the kind of advance booking a weekend fishing slot might.</dd>
+</dl></div>
+
+<p><strong>I haven't made this trip myself, so here's the plan I'd actually book: the first bus out, on a weekday rather than a Saturday, and the fishing-zone ticket bought the moment the gate opens.</strong> A frozen river with a million footprints on it is still worth seeing once, but the version with room to actually crouch over your own hole is the one worth the long ride out.</p>
+<p class="notice">Prices and hours were checked on 2026-12-21; they change, so double-check before you go.</p>
+<div class="next"><b>Read next</b><ul><li><a href="https://korea-by-numbers.blogspot.com/2026/12/elysian-gangchon-ski-resort-from-seoul.html">Elysian Gangchon Ski Resort From Seoul Without a Tour Bus</a></li><li><a href="https://korea-by-numbers.blogspot.com/2026/12/new-years-sunrise-2027-jeongdongjin-or.html">New Year&#x27;s Sunrise 2027: Jeongdongjin or Homigot?</a></li></ul></div>
+
+<h2>Sources</h2>
+<ul>
+<li>[other] <a href="https://info.koreacharts.com/tour/en/685135/contents.html">Korea Charts tourism database (relaying Korea Tourism Organization data), 2027 festival dates, hours, address</a></li>
+<li>[other] <a href="https://info.koreacharts.com/tour/507599/contents.html">Korea Charts tourism database, pre-festival Dec 26 lighting ceremony and ice sculpture plaza opening (Korean)</a></li>
+<li>[press] <a href="https://mbiz.heraldcorp.com/article/10967520">Herald Business, 2027 festival dates, venue address, foreign-correspondent briefing</a></li>
+<li>[press] <a href="https://news.mtn.co.kr/article/2026121411421620337">MTN, 2027 fee hike and voucher structure, night-fishing and lure-fishing contest prizes (2026-12-14)</a></li>
+<li>[other] <a href="https://thesoulofseoul.net/reasons-you-have-to-experience-an-ice-fishing-festival-in-korea/">The Soul of Seoul, 2026 and proposed 2027 fees, weekend reservation note</a></li>
+<li>[press] <a href="https://www.koreatimes.co.kr/amp/southkorea/society/20260110/world-renowned-ice-fishing-festival-kicks-off-in-hwacheon">The Korea Times, 2026 opening, activities, foreign-visitor fishing area, visitor statistics</a></li>
+<li>[press] <a href="https://www.koreajoongangdaily.com/business/hwacheon-sancheoneo-ice-festival-keeps-heating-up/10688561">Korea JoongAng Daily, CNN "Seven Wonders of Winter" recognition</a></li>
+<li>[other] <a href="https://transportation.asamaru.net/시외버스/시간표/동서울종합터미널/출발/화천공영버스터미널/도착/">National bus-schedule aggregator, Dong-Seoul ↔ Hwacheon intercity bus timetable and fare</a></li>
+<li>[other] <a href="https://kbthink.com/investment/deepdive/weekly/261214-4.html">KB Think, weekly FX report, USD/KRW around ₩1,330 (week of 2026-12-14)</a></li>
+<li>[press] <a href="https://www.koreajoongangdaily.com/business/lunchflation-puts-the-squeeze-on-seoul-restaurateurs-as-margins-collapse-customers-flee/12625454">Korea JoongAng Daily, Seoul kalguksu price average, as of April 2026</a></li>
+<li>[press] <a href="https://www.seoul.co.kr/news/economy/2025/01/20/20250120500133">Seoul Shinmun, Starbucks Korea Americano price, effective Jan 24, 2025</a></li>
+</ul><div class="author"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@cb92786aa04eedf1a1dc56e668e2da27bfc78cac/author-la-480.jpg" alt="Illustration of Binibi, the author (AI-drawn)" width="96" height="128"/><div><b>Binibi</b><p>A Korean living in Seoul who checks the timetable before trusting the brochure.</p><p class="how">Drafted and researched with AI help, checked against the sources, then read and approved by me before it goes up.</p></div></div><!--post:2026-12-21-hwacheon-sancheoneo-ice-festival-2027--></div>
+</div></div></main></div></div></body></html>
