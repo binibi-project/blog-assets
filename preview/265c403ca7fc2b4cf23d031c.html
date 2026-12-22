@@ -1,0 +1,374 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Christmas in Korea: Why It&#x27;s a Couples&#x27; Holiday, Not Family</title>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/*
+-----------------------------------------------
+Korea with Binibi theme (from 비니비의 이것저것노트 v3)
+본문 + 오른쪽 사이드바(검색·카테고리·월별), 카드 목록에 날짜·라벨, 다크 모드 자동
+Blogger가 자동 삽입하는 부품(검색·라벨·보관함·추천글·프로필·Attribution·신고)의 자리를 전부 명시
+----------------------------------------------- */
+:root{
+  --bg:#FFFFFF; --bg2:#F5F7F9; --line:#E4E8EC;
+  --ink:#141A21; --ink2:#4B5563; --muted:#8A94A0;
+  --accent:#1F5AF6; --accent-soft:#E8EEFF;
+  --notice-bg:#FFF7E6; --notice-line:#F0C36D;
+  --radius:14px; --wrap:1080px; --side:280px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0F1317; --bg2:#171C22; --line:#242B33;
+    --ink:#E8ECF0; --ink2:#B4BCC6; --muted:#7C8794;
+    --accent:#6C9BFF; --accent-soft:#1B2740;
+    --notice-bg:#2A2416; --notice-line:#7A5E1E;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.85;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+img{max-width:100%;height:auto;border-radius:10px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+
+/* Blogger 기본 요소 정리 */
+.navbar,#navbar,.blogger-clickTrap{display:none!important}
+body{padding-top:0!important}
+.section,.widget{margin:0}
+.widget h2{display:none}
+.post-header,.post-footer-line-3,.post-location,.post-icons,.post-share-buttons,.feed-links,.post-timestamp{display:none}
+.hidden-widgets{display:none}
+
+/* 헤더 */
+.site-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+#header{flex:0 0 auto}
+#header .titlewrapper h1,#header .titlewrapper h1 a{margin:0;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);line-height:1;display:inline-flex;align-items:center;gap:8px}
+#header .titlewrapper h1::before{content:"";width:26px;height:26px;border-radius:7px;background:url('https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@main/icon-en2-180.png') center/cover no-repeat;display:inline-block;flex:none}
+#header .descriptionwrapper{display:none}
+.site-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{white-space:nowrap;font-size:14px;font-weight:600;color:var(--ink2);padding:8px 12px;border-radius:999px}
+.site-nav a:hover{background:var(--bg2);text-decoration:none;color:var(--ink)}
+
+/* 홈 히어로 */
+.hero{padding:48px 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.hero .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.hero h2{margin:0 0 10px;font-size:34px;line-height:1.2;font-weight:800;letter-spacing:-0.035em}
+.hero p{margin:0 0 22px;color:var(--ink2);font-size:16px;max-width:56ch}
+@media (max-width:600px){.hero{padding:30px 0 6px}.hero h2{font-size:26px}}
+
+/* 2단 레이아웃 */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) var(--side);gap:48px;padding:16px 0 56px}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:32px}}
+body.item-view .layout{grid-template-columns:minmax(0,1fr) var(--side)}
+@media (max-width:900px){body.item-view .layout{grid-template-columns:minmax(0,1fr)}}
+.layout>*{min-width:0}
+.post-body img,.post-body svg,.post-body iframe{max-width:100%;height:auto}
+
+/* 목록: 날짜 라벨 + 카드 */
+h2.date-header{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin:26px 0 8px;text-transform:uppercase}
+.date-outer:first-child h2.date-header{margin-top:6px}
+.blog-posts .post-outer{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:0 0 14px;transition:transform .15s ease,border-color .15s ease}
+.blog-posts .post-outer:hover{transform:translateY(-2px);border-color:var(--accent)}
+.post-title{margin:0 0 8px;font-size:22px;line-height:1.35;font-weight:800;letter-spacing:-0.02em}
+.post-title a{color:var(--ink)}
+.post-title a:hover{text-decoration:none;color:var(--accent)}
+.post-body{color:var(--ink2);font-size:16px}
+.jump-link{margin-top:10px}
+.jump-link a{font-weight:700;font-size:14px}
+.post-body img.thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:4px 0 14px}
+body.item-view .post-body img.thumb{display:none}
+.post-footer{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.post-footer-line{display:contents}
+.post-author{font-weight:600;color:var(--ink2)}
+.post-labels{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.post-labels a{background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:999px;font-weight:600;font-size:12px}
+.post-labels a:hover{text-decoration:none}
+.post-comment-link{margin-left:auto}
+.blog-pager{display:flex;justify-content:space-between;margin:28px 0 0;font-weight:600}
+.blog-pager .home-link{display:none}
+.status-msg-wrap{margin:28px 0 0;width:100%}
+.status-msg-body{position:static;padding:0;background:transparent;color:var(--muted);font-size:15px}
+.status-msg-border,.status-msg-bg{display:none}
+
+/* 글 페이지 */
+body.item-view .blog-posts .post-outer{background:transparent;border:0;padding:0;margin:0}
+body.item-view .blog-posts .post-outer:hover{transform:none}
+body.item-view h2.date-header{margin:34px 0 6px}
+body.item-view .post-title{font-size:34px;line-height:1.25;margin:0 0 22px}
+body.item-view .post-body{color:var(--ink);font-size:17.5px}
+.post-body p.deck{margin:0 0 18px;color:var(--ink2);font-size:17px;line-height:1.7}
+.blog-posts .post-body p.deck{margin:0}
+body.item-view .post-footer{border-top:1px solid var(--line);padding-top:16px;margin-top:36px}
+@media (max-width:600px){body.item-view .post-title{font-size:27px}}
+.post-body p{margin:0 0 1.15em}
+.post-body h2{font-size:22px;font-weight:800;letter-spacing:-0.02em;margin:2em 0 .7em;padding-left:14px;border-left:4px solid var(--accent);line-height:1.35}
+.post-body h3{font-size:19px;font-weight:700;margin:1.6em 0 .6em}
+.post-body ul,.post-body ol{padding-left:1.4em;margin:0 0 1.15em}
+.post-body li{margin-bottom:.35em}
+.post-body blockquote{margin:1.4em 0;padding:14px 18px;background:var(--bg2);border-left:4px solid var(--line);border-radius:0 10px 10px 0;color:var(--ink2)}
+.post-body table{width:100%;border-collapse:collapse;font-size:15px;margin:1.2em 0;display:block;overflow-x:auto}
+.post-body th,.post-body td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+@media (max-width:600px){.post-body table{font-size:14px}.post-body th,.post-body td{white-space:nowrap;padding:8px 10px}}
+.post-body th{background:var(--bg2);font-weight:700;white-space:nowrap}
+.post-body code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--bg2);padding:2px 6px;border-radius:6px}
+.post-body sup{font-size:11px;line-height:0;margin-left:2px}
+.post-body sup a{color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 5px;font-weight:600}
+.post-body sup a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+.post-body .notice{background:var(--notice-bg);border:1px solid var(--notice-line);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--ink2);margin:2em 0 0}
+.post-body hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+/* 강조 */
+.post-body strong{font-weight:800;color:var(--ink)}
+.post-body em{font-style:normal;color:var(--accent);font-weight:600}
+.post-body u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.post-body mark{background:var(--accent-soft);color:var(--ink);padding:0 4px;border-radius:3px}
+/* 핵심 숫자 타일 */
+.post-body .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 1.4em}
+.post-body .kv>div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.post-body .kv b{display:block;font-size:26px;font-weight:800;letter-spacing:-0.02em;line-height:1.1;color:var(--ink)}
+.post-body .kv span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+.post-body .kv i{font-style:normal;font-size:12px;font-weight:700;color:var(--accent)}
+/* 3줄 요약 */
+.post-body .tldr{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 1.6em;font-size:15.5px}
+.post-body .tldr>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.post-body .tldr ul{margin:0;padding-left:1.2em}
+.post-body .tldr li{margin-bottom:.3em}
+/* 차트 */
+.post-body figure.chart{margin:1.4em 0;padding:16px 16px 10px;background:var(--bg2);border:1px solid var(--line);border-radius:12px}
+.post-body figure.chart svg{display:block;width:100%;height:auto}
+.post-body figure.chart figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+/* 표 */
+.post-body table{border-radius:10px;border:1px solid var(--line)}
+.post-body td b{font-weight:800}
+.post-body .check{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:1.4em 0}
+.post-body .check>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .check ul{margin:0;padding-left:1.2em}
+.post-body .tldr li b,.post-body .check li b{color:var(--ink)}
+/* 자주 묻는 질문: 질문은 굵게, 답은 첫 마디가 결론 */
+.post-body .faq{border-top:1px solid var(--line);margin:2em 0 1.4em;padding-top:1em}
+.post-body .faq>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.post-body .faq dl{margin:0}
+.post-body .faq dt{font-weight:700;color:var(--ink);margin:1em 0 .3em;padding-left:1.6em;position:relative}
+.post-body .faq dt::before{content:'Q';position:absolute;left:0;color:var(--accent);font-weight:800}
+.post-body .faq dd{margin:0 0 .6em;padding-left:1.6em;color:var(--ink2)}
+/* 표 바로 아래 한 줄 캡션(출처·기준일) */
+.post-body p.table-note{font-size:13px;color:var(--muted);margin:-.6em 0 1.2em}
+/* 다음에 읽을 글: 손으로 고른 링크 2개 */
+.post-body .next{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:2em 0 1em}
+.post-body .next>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .next ul{margin:0;padding-left:1.1em}
+.post-body .next a{font-weight:700}
+/* 작성자 상자: 캐릭터 + 소개 + 이 글을 만드는 방법 */
+.post-body .author{display:flex;gap:14px;align-items:flex-start;background:var(--bg2);border-radius:14px;padding:16px 18px;margin:2.4em 0 0}
+.post-body .author img{width:96px;height:128px;border-radius:12px;object-fit:cover;flex:none;margin:0;border:0}
+.post-body .author b{display:block;color:var(--ink);font-size:16px}
+.post-body .author p{margin:.2em 0 0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
+.post-body .author p.how{font-size:13px;color:var(--muted);margin-top:.5em}
+/* 제 경우 (1인칭 관점) */
+.post-body .me{border:1px dashed var(--accent);border-radius:12px;padding:14px 18px;margin:1.6em 0;font-size:15.5px;color:var(--ink)}
+.post-body .me b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+/* 대표 사진 */
+.post-body figure.cover{margin:0 0 1.4em}
+.post-body figure.cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.post-body figure.cover figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+/* 본문 이미지 */
+.post-body figure.img{margin:1.4em 0}
+.post-body figure.img img{width:100%;max-height:520px;object-fit:cover;border-radius:12px}
+.post-body figure.img figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+/* 용어 설명 드롭박스 */
+.post-body details.term{border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin:.9em 0;padding:0}
+.post-body details.term summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:14.5px;list-style:none;display:flex;align-items:center;gap:8px}
+.post-body details.term summary::before{content:"?";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;flex:0 0 auto}
+.post-body details.term summary::-webkit-details-marker{display:none}
+.post-body details.term[open] summary{border-bottom:1px solid var(--line)}
+.post-body details.term p{margin:0;padding:10px 14px 12px;font-size:14.5px;color:var(--ink2)}
+/* 더 깊이 */
+.post-body .deeper{border:1px solid var(--line);border-left:4px solid var(--ink2);border-radius:0 12px 12px 0;padding:14px 18px;margin:1.6em 0;background:var(--bg)}
+.post-body .deeper b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
+.post-body .deeper ul{margin:0;padding-left:1.2em}
+.post-body .deeper li{margin-bottom:.45em}
+
+/* 댓글 */
+.comments{margin-top:36px}
+.comments h4{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 10px}
+#comment-post-message{margin-top:20px}
+
+/* 사이드바 */
+.sidebar .widget{margin:0 0 30px}
+.sidebar .widget h2{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li{margin:0}
+/* 검색 */
+.BlogSearch table,.BlogSearch tbody{display:block;width:100%}
+.BlogSearch tr{display:flex;gap:6px;align-items:center}
+.BlogSearch td{display:block;padding:0;border:0}
+.BlogSearch td.gsc-input{flex:1}
+.BlogSearch input.gsc-input{width:100%;height:40px;font:inherit;font-size:14px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);outline:none;margin:0}
+.BlogSearch input.gsc-input:focus{border-color:var(--accent)}
+.BlogSearch input.gsc-search-button{height:40px;font:inherit;font-size:13px;font-weight:700;padding:0 14px;border:0;border-radius:10px;background:var(--accent);color:#fff;cursor:pointer;margin:0}
+/* 카테고리(라벨) → 칩 */
+.sidebar .Label ul{display:flex;flex-wrap:wrap;gap:8px}
+.sidebar .Label li a{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.sidebar .Label li a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.sidebar .Label li span{font-size:12px;color:var(--muted);margin-left:2px}
+/* 월별 보관함 → 평평한 목록 */
+.sidebar .BlogArchive .toggle,.sidebar .BlogArchive ul.posts{display:none}
+.sidebar .BlogArchive li.archivedate{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.sidebar .BlogArchive li.archivedate a{color:var(--ink2);font-weight:600}
+.sidebar .BlogArchive .post-count{color:var(--muted);font-size:12px;margin-left:4px}
+.sidebar .BlogArchive ul.hierarchy ul.hierarchy{padding-left:12px}
+/* 사이드바 소개 박스 */
+.side-about{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:14px;color:var(--ink2);margin-bottom:30px}
+.side-about strong{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+
+/* 푸터 */
+.site-footer{border-top:1px solid var(--line);background:var(--bg2);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+.site-footer .PageList ul{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.site-footer .PageList a{color:var(--ink2);font-weight:600}
+.footer-note{margin:0 0 10px;max-width:60ch}
+.footer-meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12px;color:var(--muted)}
+.footer-meta .section,.footer-meta .widget,.footer-meta .widget-content,.footer-meta h3{display:inline;margin:0;font-size:12px;font-weight:400;text-align:left!important}
+.footer-meta .widget{margin-right:16px}
+.footer-meta a{color:var(--muted)}
+
+.preview-bar{background:#FFF4D6;color:#5B4500;font-size:13px;line-height:1.5;padding:8px 16px;text-align:center}
+</style></head>
+<body class="item-view"><div style="position:sticky;top:0;z-index:9;background:#E8F5EE;padding:10px 16px;text-align:center">
+<button id="cp" style="font-size:16px;padding:10px 18px;border-radius:8px;border:0;background:#0a7d45;color:#fff">📋 전체 복사</button>
+<span id="cpok" style="margin-left:8px;font-size:14px"></span>
+<textarea id="cpt" readonly style="position:absolute;left:-9999px">✍️ 내 경험 넣기 — 사실일 때만 체크
+
+🎯 이번 글의 목적
+
+한국에서 크리스마스가 왜 설날·추석 같은 가족 명절이 아니라 커플의 날이 됐는지, 법적으로 공휴일이 된 시점과 2026년에 대체공휴일이 없는 이유, 올해 호텔 케이크 가격 같은 실제 숫자까지 영어권 독자에게 설명한다.
+
+🧭 주요 토픽·전할 내용
+
+- 크리스마스가 왜 설날·추석처럼 가족 명절이 되지 못했는지 (종교 비중, 법 제정 시점)
+- 한국에서 크리스마스가 실제로 어떤 모습인지 (커플 문화, 호텔 케이크 가격 경쟁)
+- 12월 25일이 실제로 쉬는 날인지, 2026년과 2027년 대체공휴일 여부
+
+🙋 내 경험을 넣을 질문 5개
+
+자리마다 실제로 맞는 문장 하나에만 체크하세요. 체크하지 않은 자리는 글에서 빠져요.
+직접 쓰려면 PR에 댓글로 편하게 남기세요(명령어 필요 없음). 알맞은 자리에 다듬어 넣은 뒤 게시될 글의 한글 전문을 댓글로 보내요. 읽고 「실행해줘」라고 하면 게시돼요. 답은 댓글 하나에 모아 주세요.
+
+자리 1 · 자라면서 가족이 12월 25일을 설날이나 추석처럼 명절로 챙긴 적 있으세요, 아니면 그냥 평범한 날이었나요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 2 · 한국에서 크리스마스 이브에 커플로 보내 보신 적 있으세요? 그날 밤 실제로 어디서 뭘 했고 얼마나 썼어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 3 · 이런 호텔 크리스마스 케이크를 직접 사거나 선물 받아 보신 적 있으세요? 가격 보고 어떠셨어요, 맛은 가격값을 했나요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 4 · 12월 25일에 은행이나 관공서가 당연히 열려 있을 거라 생각했다가 낭패 본 적, 아니면 크리스마스 이브 밤 늦게 택시 잡느라 고생한 적 있으세요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 5 · 한국에서 보낸 크리스마스 중에 아직도 기억에 남는 한 장면이 있으세요? 뭘 보거나 듣고 놀랐어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)</textarea></div>
+<script>document.getElementById("cp").onclick=function(){var t=document.getElementById("cpt"),ok=document.getElementById("cpok");
+function done(){ok.textContent="복사됐어요"}function old(){t.select();t.setSelectionRange(0,t.value.length);document.execCommand("copy");done()}
+if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(done,old)}else{old()}}</script><div class="preview-bar">Preview (private draft). Merging the PR publishes it.</div>
+<header class="site-header"><div class="wrap"><div id="header"><div class="titlewrapper"><h1>Korea with Binibi</h1></div></div></div></header>
+<div class="wrap"><div class="layout" style="grid-template-columns:minmax(0,1fr)"><main><div class="blog-posts"><div class="post-outer">
+<h3 class="post-title">Christmas in Korea: Why It&#x27;s a Couples&#x27; Holiday, Not Family</h3><div class="post-body"><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/81/Myeong-dong_Christmas.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="" width="1200" height="675" loading="lazy"/><p class="deck">The 1949 decree behind Dec. 25, why 2026 brings no extra day off, record hotel cake prices, and why Koreans date instead of gathering as family.</p><div class="tldr"><b>Quick answer</b><ul>
+<li><b>It became law in 1949, not through church pressure</b>: a presidential decree issued less than a year after the Republic of Korea's founding put December 25 on the list of government holidays, and it has stayed a single day ever since.</li>
+<li><b>2026 brings no extra day off</b>: Christmas only triggers a substitute holiday when it lands on a Saturday or Sunday, and this year it falls on a Friday.</li>
+<li><b>It's a couples' day, not a family one</b>: Seollal and Chuseok are each three-day family holidays by law; Christmas is one day, so <u>don't expect a quiet family scene if you're here on the 25th</u>.</li>
+</ul></div><!--more--><figure class="cover"><img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Myeong-dong_Christmas.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="A couple pauses at a Myeongdong crosswalk to look at a department store&#x27;s lit Christmas display, with N Seoul Tower visible in the distance" width="1200" height="1600" loading="lazy"/><figcaption>A couple pauses at a Myeongdong crosswalk to look at a department store&#x27;s lit Christmas display, with N Seoul Tower visible in the distance · Photo: <a href="https://commons.wikimedia.org/wiki/File:Myeong-dong_Christmas.jpg" rel="nofollow">Jh021</a> / Wikimedia Commons (CC BY 4.0)</figcaption></figure><p>Walk through Myeongdong on a December night and the first thing that lands isn't a carol or a crèche. It's couples, two by two, phones up, photographing the lights strung over a street that doesn't slow down for the holiday the way a lot of the world expects it to. Seollal empties this city for three days every year; Christmas doesn't empty anything. If you grew up somewhere Christmas meant a house full of relatives, it's worth sitting with that difference for a second, because what's happening here is a genuinely different holiday wearing the same decorations.</p>
+
+
+<details class="term"><summary>What is 기독탄신일 on a Korean calendar?</summary><p>The legal name for December 25 in Korea's holiday law, literally "the Christian birthday." It only designates the day off; it says nothing about how anyone is supposed to spend it, which turned out to matter.</p></details>
+
+<h2>🎄 Why isn't Christmas the family holiday here?</h2>
+<p><strong>Because the law never asked anyone to spend it with family, and the holidays that do ask were already taken.</strong> <a href="https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=74319">Korea's holiday regulation</a> sets aside three full days each for Seollal and Chuseok, the two holidays built around a family table, and gives Christmas exactly one. Christmas simply arrived too late, and too lightly, to compete for that role.</p>
+<p>Korea's government wrote December 25 into law almost as soon as it had a government to write it into. Presidential Decree 124, issued June 4, 1949, less than a year after the Republic of Korea's founding, listed "12월25일(기독탄생일)" among the holidays observed at every government office. Some accounts push the date earlier, to a U.S. military government rule from 1945-48; the two sources disagree on exactly when it started, but by 1949 at the latest it was already law, well before Christianity had much of a foothold here.</p>
+<p>That foothold stayed thin. A January 2024 count by the Korean National Association of Christian Pastors found 63% of Koreans describe themselves as having no religion, with Protestants at 17% (about 8.7 million people) and Catholics at 8% (about 4.1 million). Buddhism had centuries more time to settle into local custom: it arrived around 372 and was the state religion through most of the Goryeo dynasty, from 918 to 1392. Christmas never had that kind of runway before it became just another day off.</p>
+<p>Church still keeps its own version of the day, even if the country doesn't stop for it. Congregations across Korea hold their own Christmas Eve or Christmas morning services and choir concerts every year, open to anyone who walks in, the way the one below was photographed at a church in Gwacheon.</p>
+<figure class="img"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/141225%EA%B3%BC%EC%B2%9C%EA%B5%90%ED%9A%8C_%EC%84%B1%EA%B0%80%EB%8C%80_%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4_%EC%B6%95%ED%95%98%EA%B3%B5%EC%97%B030.jpg/1280px-141225%EA%B3%BC%EC%B2%9C%EA%B5%90%ED%9A%8C_%EC%84%B1%EA%B0%80%EB%8C%80_%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4_%EC%B6%95%ED%95%98%EA%B3%B5%EC%97%B030.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="A choir in matching suits and bow ties sings on stage in front of a snowy night-scene backdrop at a Gwacheon church&#x27;s Christmas concert, December 2014" width="1200" height="1800" loading="lazy"/><figcaption>A choir in matching suits and bow ties sings on stage in front of a snowy night-scene backdrop at a Gwacheon church&#x27;s Christmas concert, December 2014 · Photo: <a href="https://commons.wikimedia.org/wiki/File:141225%EA%B3%BC%EC%B2%9C%EA%B5%90%ED%9A%8C_%EC%84%B1%EA%B0%80%EB%8C%80_%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4_%EC%B6%95%ED%95%98%EA%B3%B5%EC%97%B030.jpg" rel="nofollow">최광모</a> / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
+
+<p>Lay the holiday law next to the calendar and the pattern is obvious.</p>
+<table>
+<thead>
+<tr>
+<th>Holiday</th>
+<th>Length under the law</th>
+<th>What it's for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🧧 Seollal (Lunar New Year)</td>
+<td>3 days (day before, the day, day after)</td>
+<td>Family gathering, ancestral rites</td>
+</tr>
+<tr>
+<td>🌕 Chuseok</td>
+<td>3 days (day before, the day, day after)</td>
+<td>Family gathering, harvest rites</td>
+</tr>
+<tr>
+<td>🎄 Christmas</td>
+<td>1 day (Dec. 25 only)</td>
+<td>Not specified by law</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">Source: Korea's holiday regulation (elaw.klri.re.kr translation), current text, checked 2026-12-22.</p>
+
+<h2>💘 What does a Korean Christmas actually look like, then?</h2>
+<p><strong>Without a family script to follow, Christmas filled the gap with dating, and the day reads a lot closer to Valentine's than to a holiday dinner.</strong> Local media call it <a href="https://www.koreajoongangdaily.com/news/2024-12-21/why/WHY-Valentines-Day-with-Santa-How-Christmas-became-a-couples-holiday-in-Korea/2205575">"Valentine's Day, with Santa"</a>, and December 25 doubles as a popular date to mark a couple's 100th day together, a milestone most Korean couples track.</p>
+<details class="term"><summary>What does "sol-k" mean?</summary><p>Short for "solo Christmas," slang for spending the day single. Online communities joke about the day as "couples' hell and singles' heaven," a line that cuts both ways depending on who's saying it.</p></details>
+
+<p>Nowhere is that couples'-holiday economy more visible than a five-star hotel's cake counter in December. Think of the fanciest one less as dessert than as a once-a-year flagship item, priced for the photo as much as the slice. The Shilla Seoul's top cake this year, The Finest Reserve, sells for <strong>₩600,000 (about $448 at this week's rate)</strong>, itself 20% above the same hotel's priciest cake last year. That's roughly a month of groceries for a small household, spent on a cake that serves maybe ten people, once.</p>
+<p>It isn't alone. Walkerhill's "Lumière Golden Noël" runs ₩550,000, up 44.7% from last year's ₩380,000 top cake, with a 0.5-gram pure-gold ornament credited for most of the jump. JW Marriott's top cake is ₩450,000 and the Grand InterContinental Seoul Parnas prices its limited-edition cake at ₩400,000.</p>
+<figure class="chart"><svg viewBox="0 0 640 340" width="100%" role="img" aria-label="Top 2026 Christmas cake price by hotel (KRW)" style="max-width:640px;font-family:inherit;font-variant-numeric:tabular-nums"><text x="56" y="24" font-size="15" font-weight="700" fill="var(--ink,#141A21)">Top 2026 Christmas cake price by hotel (KRW)</text><line x1="56" x2="620" y1="288.0" y2="288.0" stroke="var(--line,#E4E8EC)" stroke-width="1"/><text x="48" y="292.0" font-size="11" text-anchor="end" fill="var(--muted,#8A94A0)">0원</text><line x1="56" x2="620" y1="227.0" y2="227.0" stroke="var(--line,#E4E8EC)" stroke-width="1"/><text x="48" y="231.0" font-size="11" text-anchor="end" fill="var(--muted,#8A94A0)">168,000원</text><line x1="56" x2="620" y1="166.0" y2="166.0" stroke="var(--line,#E4E8EC)" stroke-width="1"/><text x="48" y="170.0" font-size="11" text-anchor="end" fill="var(--muted,#8A94A0)">336,000원</text><line x1="56" x2="620" y1="105.0" y2="105.0" stroke="var(--line,#E4E8EC)" stroke-width="1"/><text x="48" y="109.0" font-size="11" text-anchor="end" fill="var(--muted,#8A94A0)">504,000원</text><line x1="56" x2="620" y1="44.0" y2="44.0" stroke="var(--line,#E4E8EC)" stroke-width="1"/><text x="48" y="48.0" font-size="11" text-anchor="end" fill="var(--muted,#8A94A0)">672,000원</text><text x="126.5" y="308" font-size="12" text-anchor="middle" fill="var(--muted,#8A94A0)">Grand InterContinental Parnas</text><text x="267.5" y="308" font-size="12" text-anchor="middle" fill="var(--muted,#8A94A0)">JW Marriott</text><text x="408.5" y="308" font-size="12" text-anchor="middle" fill="var(--muted,#8A94A0)">Walkerhill</text><text x="549.5" y="308" font-size="12" text-anchor="middle" fill="var(--muted,#8A94A0)">Shilla Seoul</text><rect x="82.4" y="142.8" width="88.1" height="145.2" rx="3" fill="var(--accent,#1F5AF6)"/><text x="126.5" y="136.8" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink,#141A21)">400,000원</text><rect x="223.4" y="124.6" width="88.1" height="163.4" rx="3" fill="var(--accent,#1F5AF6)"/><text x="267.5" y="118.6" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink,#141A21)">450,000원</text><rect x="364.4" y="88.3" width="88.1" height="199.7" rx="3" fill="var(--accent,#1F5AF6)"/><text x="408.5" y="82.3" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink,#141A21)">550,000원</text><rect x="505.4" y="70.1" width="88.1" height="217.9" rx="3" fill="var(--accent,#1F5AF6)"/><text x="549.5" y="64.1" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink,#141A21)">600,000원</text></svg><figcaption>자료: <a href="https://news.mtn.co.kr/article/2026112309335083865" rel="nofollow">MTN Money Today (2026-11-21, 2026-11-23)</a></figcaption></figure>
+
+<p class="table-note">Prices are each hotel's single priciest 2026 Christmas cake, not an average; cheaper lines exist at every hotel named.</p>
+
+<p>None of that is required reading for a good Christmas here. <em>If a cake with a gold ornament sounds like the wrong kind of Christmas story, skip it entirely</em> — the lights along Cheonggyecheon and the tree at Gwanghwamun Square cost nothing to walk past, and most couples' actual plans run closer to a nice dinner than a gold-flecked cake.</p>
+<h2>📅 Is December 25 actually a day off, and does Seoul run late that night?</h2>
+<p><strong>Yes, it's a legal holiday, but in a year like 2026 it buys you nothing extra.</strong> Government offices and courts close for the single day, and so do public schools. The same regulation only creates a substitute holiday for Christmas when it falls on a Saturday or Sunday, or when it overlaps another holiday on the list. December 25, 2026 falls on a Friday, so none of those conditions apply, and the holiday stays a single day.</p>
+<p>Next year tips the other way. December 25, 2027 lands on a Saturday, which is exactly the trigger the regulation names for Christmas (unlike Seollal and Chuseok, whose substitute rule only fires when they land on a Sunday), so Monday, December 27, 2027, becomes a substitute holiday.</p>
+<p>Not every corner of the city treats December 25 as strictly Christian, either. For more than a dozen years now, Jogyesa, the head temple of Korea's largest Buddhist order, has strung its own Christmas tree on its grounds each year and lit it together with leaders from other faiths, a gesture its monks describe as interfaith goodwill rather than a Buddhist Christmas.</p>
+<figure class="img"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jogyesa_Christmas_Tree_2014_03_%2815427791763%29.jpg/1280px-Jogyesa_Christmas_Tree_2014_03_%2815427791763%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Buddhist monks and children dressed as Santa pose beside a lit Christmas tree in front of Jogyesa temple&#x27;s main hall in Seoul, at its 2014 tree-lighting ceremony" width="1200" height="731" loading="lazy"/><figcaption>Buddhist monks and children dressed as Santa pose beside a lit Christmas tree in front of Jogyesa temple&#x27;s main hall in Seoul, at its 2014 tree-lighting ceremony · Photo: <a href="https://commons.wikimedia.org/wiki/File:Jogyesa_Christmas_Tree_2014_03_(15427791763).jpg" rel="nofollow">Republic of  Korea from Seoul, Republic of Korea</a> / Wikimedia Commons (CC BY-SA 2.0)</figcaption></figure>
+
+<p>The city also gives you a little help getting home that week, just not specifically on Christmas itself. Seoul's year-end transport plan adds temporary late-night taxi stands at four hubs, including Seoul Station and Gangnam Station, from 23:30 to 01:00, with December 24 among the covered nights, and extends last buses on 87 routes to 01:00 from December 17 through 31. <em>That bus extension skips Sundays and public holidays</em>, though, so it covers the night you're out on Christmas Eve but not the night of Christmas Day itself, which is the very holiday it's built to skip.</p>
+<div class="deeper"><b>Go deeper</b><ul>
+<li><b>If you have one more day</b>: Seollal is Korea's real family holiday; see how different the shutdown actually looks in <a href="/posts/2026-12-09-seollal-explained">Seollal, Explained</a>.</li>
+<li><b>What locals argue about</b>: whether "couples' holiday" is even the right label anymore, with some commentary calling it closer to a shopping event than a dating one.</li>
+<li><b>Watch for</b>: hotel cake pre-orders open in late November and the priciest ones sell out fast, so decide well before mid-December if you actually want one.</li>
+</ul></div>
+
+<div class="faq"><b>FAQ</b><dl>
+<dt>Do non-Christians get December 25 off too?</dt>
+<dd>Yes. The holiday regulation doesn't condition the day off on religion, so it applies the same way at every government office and school regardless of who works there. Private employers aren't legally bound by the same list, though most follow it anyway.</dd>
+<dt>Is gift-giving a big part of the day, the way it might be where you're from?</dt>
+<dd>Less than you'd expect outside a couple's own exchange. Koreans do have a formal gift habit, cash handed over in an envelope for a wedding, a retirement or the New Year, but that's not the format Christmas takes here; what gets exchanged tends to be smaller and quirkier than a cash envelope.</dd>
+</dl></div>
+
+<p>If you're spending December 25 here expecting a quiet family day, you'll be the only one treating it that way. <strong><u>Book a table</u> if you want a good dinner, and don't expect much else around the city to be closed.</strong></p>
+<p class="notice">Prices and hours were checked on 2026-12-22; they change, so double-check before you go.</p>
+<div class="next"><b>Read next</b><ul><li><a href="https://korea-by-numbers.blogspot.com/2026/11/seouls-christmas-markets-2026-dates.html">Seoul&#x27;s Christmas Markets 2026: Dates, Prices, What&#x27;s Free</a></li><li><a href="https://korea-by-numbers.blogspot.com/2026/12/seollal-explained-koreas-real-lunar-new.html">Seollal Explained: Korea&#x27;s Real Lunar New Year Customs</a></li></ul></div>
+
+<h2>Sources</h2>
+<ul>
+<li>[official] <a href="https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=74319">Korea's holiday regulation (관공서의 공휴일에 관한 규정), Articles 2-3, Korean/English translation via elaw.klri.re.kr</a></li>
+<li>[official] <a href="https://ko.wikisource.org/wiki/%EA%B4%80%EA%B3%B5%EC%84%9C%EC%9D%98%EA%B3%B5%ED%9C%B4%EC%9D%BC%EC%97%90%EA%B4%80%ED%95%9C%EA%B1%B4_(%EC%A0%9C124%ED%98%B8)">Presidential Decree No. 124 (1949), 관공서의공휴일에관한건, original text via Korean Wikisource</a></li>
+<li>[press] <a href="https://www.koreajoongangdaily.com/news/2024-12-21/why/WHY-Valentines-Day-with-Santa-How-Christmas-became-a-couples-holiday-in-Korea/2205575">Korea JoongAng Daily, "[WHY] 'Valentine's Day, with Santa': How Christmas became a couples' holiday in Korea" (2024-12-21)</a></li>
+<li>[press] <a href="https://www.koreatimes.co.kr/opinion/20241222/christmas-in-korea-dating-money-and-work">Korea Times (David A. Tizzard opinion), "Christmas in Korea: dating, money and work" (2024-12-22)</a></li>
+<li>[press] <a href="https://news.mtn.co.kr/article/2026112015212754405">MTN Money Today, 2026 hotel Christmas cake price roundup (2026-11-21)</a></li>
+<li>[press] <a href="https://news.mtn.co.kr/article/2026112309335083865">MTN Money Today, Shilla Seoul's ₩600,000 cake (2026-11-23)</a></li>
+<li>[official] <a href="https://mediahub.seoul.go.kr/archives/2020321">Seoul Metropolitan Government, year-end late-night transport plan press release</a></li>
+<li>[other] <a href="https://api.frankfurter.dev/v1/2026-12-22?from=USD&amp;to=KRW">Frankfurter exchange-rate API, USD/KRW reference rate for 2026-12-22</a></li>
+</ul><div class="author"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@cb92786aa04eedf1a1dc56e668e2da27bfc78cac/author-la-480.jpg" alt="Illustration of Binibi, the author (AI-drawn)" width="96" height="128"/><div><b>Binibi</b><p>A Korean living in Seoul who checks the timetable before trusting the brochure.</p><p class="how">Drafted and researched with AI help, checked against the sources, then read and approved by me before it goes up.</p></div></div><!--post:2026-12-23-christmas-in-korea-couples-holiday-explained--></div>
+</div></div></main></div></div></body></html>
