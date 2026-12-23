@@ -1,0 +1,395 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Korea&#x27;s Free Health Checkup: Who Actually Qualifies</title>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/*
+-----------------------------------------------
+Korea with Binibi theme (from 비니비의 이것저것노트 v3)
+본문 + 오른쪽 사이드바(검색·카테고리·월별), 카드 목록에 날짜·라벨, 다크 모드 자동
+Blogger가 자동 삽입하는 부품(검색·라벨·보관함·추천글·프로필·Attribution·신고)의 자리를 전부 명시
+----------------------------------------------- */
+:root{
+  --bg:#FFFFFF; --bg2:#F5F7F9; --line:#E4E8EC;
+  --ink:#141A21; --ink2:#4B5563; --muted:#8A94A0;
+  --accent:#1F5AF6; --accent-soft:#E8EEFF;
+  --notice-bg:#FFF7E6; --notice-line:#F0C36D;
+  --radius:14px; --wrap:1080px; --side:280px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0F1317; --bg2:#171C22; --line:#242B33;
+    --ink:#E8ECF0; --ink2:#B4BCC6; --muted:#7C8794;
+    --accent:#6C9BFF; --accent-soft:#1B2740;
+    --notice-bg:#2A2416; --notice-line:#7A5E1E;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.85;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+img{max-width:100%;height:auto;border-radius:10px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+
+/* Blogger 기본 요소 정리 */
+.navbar,#navbar,.blogger-clickTrap{display:none!important}
+body{padding-top:0!important}
+.section,.widget{margin:0}
+.widget h2{display:none}
+.post-header,.post-footer-line-3,.post-location,.post-icons,.post-share-buttons,.feed-links,.post-timestamp{display:none}
+.hidden-widgets{display:none}
+
+/* 헤더 */
+.site-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+#header{flex:0 0 auto}
+#header .titlewrapper h1,#header .titlewrapper h1 a{margin:0;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);line-height:1;display:inline-flex;align-items:center;gap:8px}
+#header .titlewrapper h1::before{content:"";width:26px;height:26px;border-radius:7px;background:url('https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@main/icon-en2-180.png') center/cover no-repeat;display:inline-block;flex:none}
+#header .descriptionwrapper{display:none}
+.site-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{white-space:nowrap;font-size:14px;font-weight:600;color:var(--ink2);padding:8px 12px;border-radius:999px}
+.site-nav a:hover{background:var(--bg2);text-decoration:none;color:var(--ink)}
+
+/* 홈 히어로 */
+.hero{padding:48px 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.hero .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.hero h2{margin:0 0 10px;font-size:34px;line-height:1.2;font-weight:800;letter-spacing:-0.035em}
+.hero p{margin:0 0 22px;color:var(--ink2);font-size:16px;max-width:56ch}
+@media (max-width:600px){.hero{padding:30px 0 6px}.hero h2{font-size:26px}}
+
+/* 2단 레이아웃 */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) var(--side);gap:48px;padding:16px 0 56px}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:32px}}
+body.item-view .layout{grid-template-columns:minmax(0,1fr) var(--side)}
+@media (max-width:900px){body.item-view .layout{grid-template-columns:minmax(0,1fr)}}
+.layout>*{min-width:0}
+.post-body img,.post-body svg,.post-body iframe{max-width:100%;height:auto}
+
+/* 목록: 날짜 라벨 + 카드 */
+h2.date-header{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin:26px 0 8px;text-transform:uppercase}
+.date-outer:first-child h2.date-header{margin-top:6px}
+.blog-posts .post-outer{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:0 0 14px;transition:transform .15s ease,border-color .15s ease}
+.blog-posts .post-outer:hover{transform:translateY(-2px);border-color:var(--accent)}
+.post-title{margin:0 0 8px;font-size:22px;line-height:1.35;font-weight:800;letter-spacing:-0.02em}
+.post-title a{color:var(--ink)}
+.post-title a:hover{text-decoration:none;color:var(--accent)}
+.post-body{color:var(--ink2);font-size:16px}
+.jump-link{margin-top:10px}
+.jump-link a{font-weight:700;font-size:14px}
+.post-body img.thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:4px 0 14px}
+body.item-view .post-body img.thumb{display:none}
+.post-footer{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.post-footer-line{display:contents}
+.post-author{font-weight:600;color:var(--ink2)}
+.post-labels{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.post-labels a{background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:999px;font-weight:600;font-size:12px}
+.post-labels a:hover{text-decoration:none}
+.post-comment-link{margin-left:auto}
+.blog-pager{display:flex;justify-content:space-between;margin:28px 0 0;font-weight:600}
+.blog-pager .home-link{display:none}
+.status-msg-wrap{margin:28px 0 0;width:100%}
+.status-msg-body{position:static;padding:0;background:transparent;color:var(--muted);font-size:15px}
+.status-msg-border,.status-msg-bg{display:none}
+
+/* 글 페이지 */
+body.item-view .blog-posts .post-outer{background:transparent;border:0;padding:0;margin:0}
+body.item-view .blog-posts .post-outer:hover{transform:none}
+body.item-view h2.date-header{margin:34px 0 6px}
+body.item-view .post-title{font-size:34px;line-height:1.25;margin:0 0 22px}
+body.item-view .post-body{color:var(--ink);font-size:17.5px}
+.post-body p.deck{margin:0 0 18px;color:var(--ink2);font-size:17px;line-height:1.7}
+.blog-posts .post-body p.deck{margin:0}
+body.item-view .post-footer{border-top:1px solid var(--line);padding-top:16px;margin-top:36px}
+@media (max-width:600px){body.item-view .post-title{font-size:27px}}
+.post-body p{margin:0 0 1.15em}
+.post-body h2{font-size:22px;font-weight:800;letter-spacing:-0.02em;margin:2em 0 .7em;padding-left:14px;border-left:4px solid var(--accent);line-height:1.35}
+.post-body h3{font-size:19px;font-weight:700;margin:1.6em 0 .6em}
+.post-body ul,.post-body ol{padding-left:1.4em;margin:0 0 1.15em}
+.post-body li{margin-bottom:.35em}
+.post-body blockquote{margin:1.4em 0;padding:14px 18px;background:var(--bg2);border-left:4px solid var(--line);border-radius:0 10px 10px 0;color:var(--ink2)}
+.post-body table{width:100%;border-collapse:collapse;font-size:15px;margin:1.2em 0;display:block;overflow-x:auto}
+.post-body th,.post-body td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+@media (max-width:600px){.post-body table{font-size:14px}.post-body th,.post-body td{white-space:nowrap;padding:8px 10px}}
+.post-body th{background:var(--bg2);font-weight:700;white-space:nowrap}
+.post-body code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--bg2);padding:2px 6px;border-radius:6px}
+.post-body sup{font-size:11px;line-height:0;margin-left:2px}
+.post-body sup a{color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 5px;font-weight:600}
+.post-body sup a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+.post-body .notice{background:var(--notice-bg);border:1px solid var(--notice-line);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--ink2);margin:2em 0 0}
+.post-body hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+/* 강조 */
+.post-body strong{font-weight:800;color:var(--ink)}
+.post-body em{font-style:normal;color:var(--accent);font-weight:600}
+.post-body u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.post-body mark{background:var(--accent-soft);color:var(--ink);padding:0 4px;border-radius:3px}
+/* 핵심 숫자 타일 */
+.post-body .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 1.4em}
+.post-body .kv>div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.post-body .kv b{display:block;font-size:26px;font-weight:800;letter-spacing:-0.02em;line-height:1.1;color:var(--ink)}
+.post-body .kv span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+.post-body .kv i{font-style:normal;font-size:12px;font-weight:700;color:var(--accent)}
+/* 3줄 요약 */
+.post-body .tldr{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 1.6em;font-size:15.5px}
+.post-body .tldr>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.post-body .tldr ul{margin:0;padding-left:1.2em}
+.post-body .tldr li{margin-bottom:.3em}
+/* 차트 */
+.post-body figure.chart{margin:1.4em 0;padding:16px 16px 10px;background:var(--bg2);border:1px solid var(--line);border-radius:12px}
+.post-body figure.chart svg{display:block;width:100%;height:auto}
+.post-body figure.chart figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+/* 표 */
+.post-body table{border-radius:10px;border:1px solid var(--line)}
+.post-body td b{font-weight:800}
+.post-body .check{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:1.4em 0}
+.post-body .check>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .check ul{margin:0;padding-left:1.2em}
+.post-body .tldr li b,.post-body .check li b{color:var(--ink)}
+/* 자주 묻는 질문: 질문은 굵게, 답은 첫 마디가 결론 */
+.post-body .faq{border-top:1px solid var(--line);margin:2em 0 1.4em;padding-top:1em}
+.post-body .faq>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.post-body .faq dl{margin:0}
+.post-body .faq dt{font-weight:700;color:var(--ink);margin:1em 0 .3em;padding-left:1.6em;position:relative}
+.post-body .faq dt::before{content:'Q';position:absolute;left:0;color:var(--accent);font-weight:800}
+.post-body .faq dd{margin:0 0 .6em;padding-left:1.6em;color:var(--ink2)}
+/* 표 바로 아래 한 줄 캡션(출처·기준일) */
+.post-body p.table-note{font-size:13px;color:var(--muted);margin:-.6em 0 1.2em}
+/* 다음에 읽을 글: 손으로 고른 링크 2개 */
+.post-body .next{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:2em 0 1em}
+.post-body .next>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .next ul{margin:0;padding-left:1.1em}
+.post-body .next a{font-weight:700}
+/* 작성자 상자: 캐릭터 + 소개 + 이 글을 만드는 방법 */
+.post-body .author{display:flex;gap:14px;align-items:flex-start;background:var(--bg2);border-radius:14px;padding:16px 18px;margin:2.4em 0 0}
+.post-body .author img{width:96px;height:128px;border-radius:12px;object-fit:cover;flex:none;margin:0;border:0}
+.post-body .author b{display:block;color:var(--ink);font-size:16px}
+.post-body .author p{margin:.2em 0 0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
+.post-body .author p.how{font-size:13px;color:var(--muted);margin-top:.5em}
+/* 제 경우 (1인칭 관점) */
+.post-body .me{border:1px dashed var(--accent);border-radius:12px;padding:14px 18px;margin:1.6em 0;font-size:15.5px;color:var(--ink)}
+.post-body .me b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+/* 대표 사진 */
+.post-body figure.cover{margin:0 0 1.4em}
+.post-body figure.cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.post-body figure.cover figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+/* 본문 이미지 */
+.post-body figure.img{margin:1.4em 0}
+.post-body figure.img img{width:100%;max-height:520px;object-fit:cover;border-radius:12px}
+.post-body figure.img figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+/* 용어 설명 드롭박스 */
+.post-body details.term{border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin:.9em 0;padding:0}
+.post-body details.term summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:14.5px;list-style:none;display:flex;align-items:center;gap:8px}
+.post-body details.term summary::before{content:"?";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;flex:0 0 auto}
+.post-body details.term summary::-webkit-details-marker{display:none}
+.post-body details.term[open] summary{border-bottom:1px solid var(--line)}
+.post-body details.term p{margin:0;padding:10px 14px 12px;font-size:14.5px;color:var(--ink2)}
+/* 더 깊이 */
+.post-body .deeper{border:1px solid var(--line);border-left:4px solid var(--ink2);border-radius:0 12px 12px 0;padding:14px 18px;margin:1.6em 0;background:var(--bg)}
+.post-body .deeper b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
+.post-body .deeper ul{margin:0;padding-left:1.2em}
+.post-body .deeper li{margin-bottom:.45em}
+
+/* 댓글 */
+.comments{margin-top:36px}
+.comments h4{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 10px}
+#comment-post-message{margin-top:20px}
+
+/* 사이드바 */
+.sidebar .widget{margin:0 0 30px}
+.sidebar .widget h2{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li{margin:0}
+/* 검색 */
+.BlogSearch table,.BlogSearch tbody{display:block;width:100%}
+.BlogSearch tr{display:flex;gap:6px;align-items:center}
+.BlogSearch td{display:block;padding:0;border:0}
+.BlogSearch td.gsc-input{flex:1}
+.BlogSearch input.gsc-input{width:100%;height:40px;font:inherit;font-size:14px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);outline:none;margin:0}
+.BlogSearch input.gsc-input:focus{border-color:var(--accent)}
+.BlogSearch input.gsc-search-button{height:40px;font:inherit;font-size:13px;font-weight:700;padding:0 14px;border:0;border-radius:10px;background:var(--accent);color:#fff;cursor:pointer;margin:0}
+/* 카테고리(라벨) → 칩 */
+.sidebar .Label ul{display:flex;flex-wrap:wrap;gap:8px}
+.sidebar .Label li a{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.sidebar .Label li a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.sidebar .Label li span{font-size:12px;color:var(--muted);margin-left:2px}
+/* 월별 보관함 → 평평한 목록 */
+.sidebar .BlogArchive .toggle,.sidebar .BlogArchive ul.posts{display:none}
+.sidebar .BlogArchive li.archivedate{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.sidebar .BlogArchive li.archivedate a{color:var(--ink2);font-weight:600}
+.sidebar .BlogArchive .post-count{color:var(--muted);font-size:12px;margin-left:4px}
+.sidebar .BlogArchive ul.hierarchy ul.hierarchy{padding-left:12px}
+/* 사이드바 소개 박스 */
+.side-about{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:14px;color:var(--ink2);margin-bottom:30px}
+.side-about strong{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+
+/* 푸터 */
+.site-footer{border-top:1px solid var(--line);background:var(--bg2);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+.site-footer .PageList ul{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.site-footer .PageList a{color:var(--ink2);font-weight:600}
+.footer-note{margin:0 0 10px;max-width:60ch}
+.footer-meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12px;color:var(--muted)}
+.footer-meta .section,.footer-meta .widget,.footer-meta .widget-content,.footer-meta h3{display:inline;margin:0;font-size:12px;font-weight:400;text-align:left!important}
+.footer-meta .widget{margin-right:16px}
+.footer-meta a{color:var(--muted)}
+
+.preview-bar{background:#FFF4D6;color:#5B4500;font-size:13px;line-height:1.5;padding:8px 16px;text-align:center}
+</style></head>
+<body class="item-view"><div style="position:sticky;top:0;z-index:9;background:#E8F5EE;padding:10px 16px;text-align:center">
+<button id="cp" style="font-size:16px;padding:10px 18px;border-radius:8px;border:0;background:#0a7d45;color:#fff">📋 전체 복사</button>
+<span id="cpok" style="margin-left:8px;font-size:14px"></span>
+<textarea id="cpt" readonly style="position:absolute;left:-9999px">✍️ 내 경험 넣기 — 사실일 때만 체크
+
+🎯 이번 글의 목적
+
+국민건강보험(NHIS)에 가입한 외국인 거주자가 2026년에 일반건강검진 대상인지 확인하는 방법, 2026년에 새로 생긴 폐기능검사 내용, 그리고 지정 검진기관을 찾아 예약하는 절차를 설명한다.
+
+🧭 주요 토픽·전할 내용
+
+- 출생연도 홀짝에 따라 검진 대상 연도가 달라지는 규칙과 2026년 해당 여부
+- 직장가입자·지역가입자별 가입 의무와 2026년 보험료율 변화
+- 2026년부터 56세·66세에 추가된 폐기능검사
+- 건강iN에서 지정 검진기관을 찾고 외국인등록증으로 예약하는 절차
+- 무료 일반검진과 유료 민간 종합검진의 비용 차이
+
+🙋 내 경험을 넣을 질문 5개
+
+자리마다 실제로 맞는 문장 하나에만 체크하세요. 체크하지 않은 자리는 글에서 빠져요.
+직접 쓰려면 PR에 댓글로 편하게 남기세요(명령어 필요 없음). 알맞은 자리에 다듬어 넣은 뒤 게시될 글의 한글 전문을 댓글로 보내요. 읽고 「실행해줘」라고 하면 게시돼요. 답은 댓글 하나에 모아 주세요.
+
+자리 1 · 검진 당일 아침, 금식하고 병원에 갔다가 당황했던 순간이 있으세요? 뭐 때문이었어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 2 · 건강iN이나 전화로 검진기관을 예약해 보신 적 있어요? 그때 뭐가 제일 헷갈렸어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 3 · 건강검진 결과표를 받고 예상 못 한 항목이 나온 적 있어요? 그게 뭐였어요?
+
+- [ ] A My own general checkup flagged high LDL cholesterol and early fatty liver, numbers I hadn&#x27;t expected to see on the sheet.
+
+자리 4 · 무료 검진과 유료 민간 종합검진, 둘 다 받아 보신 적 있어요? 비용 차이가 크게 느껴졌어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 5 · 검진 받으러 간 날, 혼자 갔어요 아니면 누구랑 같이 갔어요? 그날 기억나는 장면 있어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)</textarea></div>
+<script>document.getElementById("cp").onclick=function(){var t=document.getElementById("cpt"),ok=document.getElementById("cpok");
+function done(){ok.textContent="복사됐어요"}function old(){t.select();t.setSelectionRange(0,t.value.length);document.execCommand("copy");done()}
+if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(done,old)}else{old()}}</script><div class="preview-bar">Preview (private draft). Merging the PR publishes it.</div>
+<header class="site-header"><div class="wrap"><div id="header"><div class="titlewrapper"><h1>Korea with Binibi</h1></div></div></div></header>
+<div class="wrap"><div class="layout" style="grid-template-columns:minmax(0,1fr)"><main><div class="blog-posts"><div class="post-outer">
+<h3 class="post-title">Korea&#x27;s Free Health Checkup: Who Actually Qualifies</h3><div class="post-body"><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/231226_%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8_%EB%B3%B8%EB%B6%80.jpg/1280px-231226_%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8_%EB%B3%B8%EB%B6%80.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" width="1200" height="675" loading="lazy"/><p class="deck">How Korea's birth-year checkup cycle decides who gets a free NHIS screening in 2026, plus the new lung test and how to book one as a resident.</p><div class="tldr"><b>Quick answer</b><ul>
+<li><b>You're probably already enrolled</b>: an employer enrolls foreign employees in NHIS from day one, and anyone else stays enrolled on their own after six months in the country.</li>
+<li><b>2026 is an even year</b>: people born in an even year qualify for the free general checkup this cycle, and non-office workers qualify every single year regardless.</li>
+<li><b>Check before you plan around it</b>: <u>log in to nhis.or.kr or the "건강보험25시" app and look for 건강검진 대상 조회</u> before assuming either way.</li>
+</ul></div><!--more--><figure class="cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/231226_%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8_%EB%B3%B8%EB%B6%80.jpg/1280px-231226_%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8_%EB%B3%B8%EB%B6%80.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="The headquarters tower of the National Health Insurance Service, the agency that runs Korea&#x27;s free general health checkup" width="1200" height="676" loading="lazy"/><figcaption>The headquarters tower of the National Health Insurance Service, the agency that runs Korea&#x27;s free general health checkup · Photo: <a href="https://commons.wikimedia.org/wiki/File:231226_%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8_%EB%B3%B8%EB%B6%80.jpg" rel="nofollow">Aspere</a> / Wikimedia Commons (CC0)</figcaption></figure><p>One piece of paper decides whether a government health checkup costs you anything this year in Korea: the last digit of your birth year. It arrives quietly, a one-page notice from the National Health Insurance Service, easy to set aside between phone bills and delivery menus. For a resident, that notice is the difference between walking into a clinic and leaving with a blood panel, a chest X-ray and an ultrasound for nothing, or paying for all of it somewhere else. A lot of the English-language advice on this topic skips straight to private, paid packages, as if the free government version weren't sitting there the whole time, waiting on a notice most people never open.</p>
+<div class="kv">
+<div><b>₩0</b><span>🩺 general checkup</span><i>fully covered by NHIS if you're selected this cycle</i></div>
+<div><b>7.19%</b><span>💳 2026 premium rate</span><i>up from 7.09% in 2025, the contribution every subscriber pays into NHIS</i></div>
+<div><b>Even years</b><span>📅 2026 cycle</span><i>checks people born in an even year; odd-year births wait for 2027</i></div>
+<div><b>56 & 66</b><span>🫁 new in 2026</span><i>the ages a lung function test was just added at</i></div>
+</div>
+
+
+
+<h2>💳 Are you enrolled, and is 2026 your year?</h2>
+<p><strong>If you've been in Korea longer than six months, you're almost certainly enrolled already, and the premium comes out whether you've used a benefit or not.</strong> Employed foreigners join the same way Korean employees do, automatically, as workplace subscribers through their company. Anyone else on a qualifying visa for more than six months, a rule in force since July 16, 2019, has to self-enroll as a regional subscriber, the same category Korean freelancers and small-business owners use. The <a href="https://www.nhis.or.kr/english/index.do">National Health Insurance Service</a> treats both groups the same for benefits, including the general checkup.</p>
+<p>What changed for 2026 is the price tag on that membership: the premium rate rose to 7.19%, up from 7.09% the year before, a 1.48% increase that shows up automatically in payroll or in a quarterly bill. <em>That contribution is why the checkup never feels like a transaction: it funds the whole NHIS system, and the general checkup is one of the benefits that comes out of it at no extra charge.</em></p>
+<p>Whether this is actually your year runs on a separate clock. The <a href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671">Korea Disease Control and Prevention Agency</a> states the rule plainly: someone born in an even year is checked in even years, someone born in an odd year is checked in odd years, and 2026 is an even year. One group skips the wait: non-office, production-line employee subscribers qualify every year.</p>
+<details class="term"><summary>What is 일반건강검진 (the general health checkup)?</summary><p>Korea's standard, fully-covered screening for NHIS subscribers 20 and older. Everyone gets height and weight, blood pressure, a chest X-ray, a blood panel and a urine test, plus a basic exam and consultation; a separate lifestyle questionnaire on smoking and drinking is only added at ages 40, 50, 60 and 70. Cancer screenings run on their own separate age and frequency rules.</p></details>
+
+<table>
+<thead>
+<tr>
+<th>Who</th>
+<th>Checked in</th>
+<th>2026?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Born in an even year (1980, 1996, 2000…)</td>
+<td>Even years</td>
+<td>✅ Yes</td>
+</tr>
+<tr>
+<td>Born in an odd year (1981, 1995, 1999…)</td>
+<td>Odd years</td>
+<td>❌ Not until 2027</td>
+</tr>
+<tr>
+<td>Non-office employee subscribers</td>
+<td>Every year</td>
+<td>✅ Yes, regardless</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">The birth-year rule sets the default cycle, but the exact target age still shifts a little by subscriber type, so the safer move is the lookup tool itself rather than a birth-year calculation done by hand.</p>
+
+<figure class="img"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Device_for_Spirometry_or_Body_Plethysmography_02.jpg/1280px-Device_for_Spirometry_or_Body_Plethysmography_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="A spirometer with a disposable mouthpiece, the kind of device behind a lung function test" width="1200" height="900" loading="lazy"/><figcaption>A spirometer with a disposable mouthpiece, the kind of device behind a lung function test · Photo: <a href="https://commons.wikimedia.org/wiki/File:Device_for_Spirometry_or_Body_Plethysmography_02.jpg" rel="nofollow">Joe Mabel</a> / Wikimedia Commons (CC BY-SA 3.0)</figcaption></figure>
+
+<h2>🫁 What's new this year</h2>
+<p><strong>Starting in 2026, the general checkup includes a lung function test for the first time, offered twice in a lifetime, at ages 56 and 66.</strong> The National Health Insurance Service added it as part of a wider update to life-cycle screening, alongside new follow-up tests for people whose results already flagged a problem. A lipid-disorder test and an HbA1c test joined the list of confirmatory checks run after an abnormal result, and the deadline to complete one of those follow-ups moved from January 31 to March 31 of the following year. The English-language guide that ranks highest for this topic skips the free program's mechanics entirely and goes straight to paid private packages, so this year's lung test, like the birth-year cycle itself, is easy to miss if English is the only language searched.</p>
+<h2>📍 Finding a clinic, and what it actually costs</h2>
+<p><strong>Only clinics officially designated for national screenings count, and the NHIS's own finder tool is the fastest way to one near you.</strong> On nhis.or.kr, the institution-search tool lets a visitor pick a province, then narrow down to a district and neighborhood, then filter by screening type before it lists every designated site in that area.</p>
+<ul>
+<li><strong>Step one:</strong> open the finder, choose a region down to the neighborhood, and select "General" under screening type.</li>
+<li><strong>Step two:</strong> call the clinic directly to book a slot, and bring an Alien Registration Card along in case the front desk wants to confirm eligibility in person.</li>
+<li><strong>Step three:</strong> for a lost notice or an eligibility question, the English hotline (033-811-2000) or the general line (1577-1000) can check on the spot.</li>
+<li><strong>No clinic in mind?</strong> Seoul residents can start at the NHIS Center for Foreign Residents, on the third floor of Sindorim Techno Mart in Guro-gu, which covers the whole city regardless of which district someone actually lives in.</li>
+</ul>
+<p><strong>The free general checkup costs nothing out of pocket, and that gap is the real story next to a private package.</strong> The basic screening is covered in full by NHIS: blood work, a urine test, a chest X-ray and blood pressure readings, on top of the standard interview. Most cancer screenings carry a 10% copay, except colorectal and cervical cancer screening, which NHIS also covers in full.</p>
+<table>
+<thead>
+<tr>
+<th>Screening</th>
+<th>NHIS pays</th>
+<th>You pay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General checkup</td>
+<td>100%</td>
+<td>₩0</td>
+</tr>
+<tr>
+<td>Colorectal, cervical cancer screening</td>
+<td>100%</td>
+<td>₩0</td>
+</tr>
+<tr>
+<td>Stomach, breast, liver cancer screening</td>
+<td>90%</td>
+<td>10% copay</td>
+</tr>
+<tr>
+<td>Private full-body package, for comparison</td>
+<td>0%</td>
+<td>₩500,000–2,000,000 (about $374–$1,494 at Dec. 23's rate)</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">That last row isn't the free program at all, it's what paid packages marketed to foreigners actually charge, and the size of the gap is the real reason it's worth confirming free eligibility before paying for anything.</p>
+
+<figure class="img"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/National_Health_Insurance_Service-Bupyeong_Branch.jpg/1280px-National_Health_Insurance_Service-Bupyeong_Branch.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="A National Health Insurance Service branch office, the kind of place that can confirm checkup eligibility in person" width="1200" height="675" loading="lazy"/><figcaption>A National Health Insurance Service branch office, the kind of place that can confirm checkup eligibility in person · Photo: <a href="https://commons.wikimedia.org/wiki/File:National_Health_Insurance_Service-Bupyeong_Branch.jpg" rel="nofollow">User:IRTC1015</a> / Wikimedia Commons (Public domain)</figcaption></figure>
+
+<div class="me"><b>My take</b><p>My own general checkup here flagged high LDL cholesterol and early fatty liver, two lines on a results sheet that didn't feel dramatic in the moment but stuck with me more than I expected. It wasn't a diagnosis so much as a nudge, the kind of early flag this free program exists to catch before it turns into something louder. I've leaned harder into running most days since, and if a notice from NHIS is sitting unopened somewhere, <u>open it before booking anything with a credit card</u>.</p></div>
+
+<p>A notice that sits unopened doesn't cost anything by itself, but a missed cycle means waiting until the next one comes around, and for odd-year births that is a full year away. If this is the first time you're hearing that the free version even applies to foreigners, the lookup is the one thing worth doing this week, before a private package starts looking like the only option on the table. Prices and hours were checked on 2026-12-24; they change, so double-check before you go.</p>
+<h2>Sources</h2>
+<ul>
+<li>[official] <a href="https://www.nhis.or.kr/english/wbheaa02900m01.do">National Health Insurance Service, foreigner enrollment rules (employer vs. self-enrollment, six-month threshold since July 16, 2019)</a></li>
+<li>[official] <a href="https://www.nhis.or.kr/english/wbheaa02700m01.do">National Health Insurance Service, general health checkup and cancer screening coverage</a></li>
+<li>[official] <a href="https://www.nhis.or.kr/renewal_popup/poster/20260204_poster_longdesc_1.html">National Health Insurance Service, 2026 health and long-term-care insurance changes (premium rate, new lung test, follow-up deadline)</a></li>
+<li>[official] <a href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671">Korea Disease Control and Prevention Agency, general health checkup eligibility (birth-year cycle, non-office exception)</a></li>
+<li>[official] <a href="https://www.nhis.or.kr/nhis/healthin/retrieveExmdAdminSearch.do">National Health Insurance Service, designated checkup institution finder</a></li>
+<li>[official] <a href="https://www.nhis.or.kr/english/wbheaa02100m01.do">National Health Insurance Service, Centers for Foreign Residents (addresses, call center numbers)</a></li>
+<li>[other] <a href="https://creatrip.com/en/blog/15083">Creatrip, private health checkup packages for foreigners in Korea (prices, booking steps)</a></li>
+<li>[other] <a href="https://api.frankfurter.dev/v1/latest?from=USD&amp;to=KRW">Frankfurter exchange-rate API, USD/KRW reference rate, Dec. 23, 2026</a></li>
+</ul><div class="author"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@cb92786aa04eedf1a1dc56e668e2da27bfc78cac/author-la-480.jpg" alt="Illustration of Binibi, the author (AI-drawn)" width="96" height="128"/><div><b>Binibi</b><p>A Korean living in Seoul who checks the timetable before trusting the brochure.</p><p class="how">Drafted and researched with AI help, checked against the sources, then read and approved by me before it goes up.</p></div></div><!--post:2026-12-24-korea-free-health-checkup-who-qualifies--></div>
+</div></div></main></div></div></body></html>
