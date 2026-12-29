@@ -1,0 +1,422 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Yutnori: Korea&#x27;s New Year Game, and Its UNESCO Push</title>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/*
+-----------------------------------------------
+Korea with Binibi theme (from 비니비의 이것저것노트 v3)
+본문 + 오른쪽 사이드바(검색·카테고리·월별), 카드 목록에 날짜·라벨, 다크 모드 자동
+Blogger가 자동 삽입하는 부품(검색·라벨·보관함·추천글·프로필·Attribution·신고)의 자리를 전부 명시
+----------------------------------------------- */
+:root{
+  --bg:#FFFFFF; --bg2:#F5F7F9; --line:#E4E8EC;
+  --ink:#141A21; --ink2:#4B5563; --muted:#8A94A0;
+  --accent:#1F5AF6; --accent-soft:#E8EEFF;
+  --notice-bg:#FFF7E6; --notice-line:#F0C36D;
+  --radius:14px; --wrap:1080px; --side:280px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0F1317; --bg2:#171C22; --line:#242B33;
+    --ink:#E8ECF0; --ink2:#B4BCC6; --muted:#7C8794;
+    --accent:#6C9BFF; --accent-soft:#1B2740;
+    --notice-bg:#2A2416; --notice-line:#7A5E1E;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.85;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+img{max-width:100%;height:auto;border-radius:10px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+
+/* Blogger 기본 요소 정리 */
+.navbar,#navbar,.blogger-clickTrap{display:none!important}
+body{padding-top:0!important}
+.section,.widget{margin:0}
+.widget h2{display:none}
+.post-header,.post-footer-line-3,.post-location,.post-icons,.post-share-buttons,.feed-links,.post-timestamp{display:none}
+.hidden-widgets{display:none}
+
+/* 헤더 */
+.site-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+#header{flex:0 0 auto}
+#header .titlewrapper h1,#header .titlewrapper h1 a{margin:0;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);line-height:1;display:inline-flex;align-items:center;gap:8px}
+#header .titlewrapper h1::before{content:"";width:26px;height:26px;border-radius:7px;background:url('https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@main/icon-en2-180.png') center/cover no-repeat;display:inline-block;flex:none}
+#header .descriptionwrapper{display:none}
+.site-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{white-space:nowrap;font-size:14px;font-weight:600;color:var(--ink2);padding:8px 12px;border-radius:999px}
+.site-nav a:hover{background:var(--bg2);text-decoration:none;color:var(--ink)}
+
+/* 홈 히어로 */
+.hero{padding:48px 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.hero .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.hero h2{margin:0 0 10px;font-size:34px;line-height:1.2;font-weight:800;letter-spacing:-0.035em}
+.hero p{margin:0 0 22px;color:var(--ink2);font-size:16px;max-width:56ch}
+@media (max-width:600px){.hero{padding:30px 0 6px}.hero h2{font-size:26px}}
+
+/* 2단 레이아웃 */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) var(--side);gap:48px;padding:16px 0 56px}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:32px}}
+body.item-view .layout{grid-template-columns:minmax(0,1fr) var(--side)}
+@media (max-width:900px){body.item-view .layout{grid-template-columns:minmax(0,1fr)}}
+.layout>*{min-width:0}
+.post-body img,.post-body svg,.post-body iframe{max-width:100%;height:auto}
+
+/* 목록: 날짜 라벨 + 카드 */
+h2.date-header{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin:26px 0 8px;text-transform:uppercase}
+.date-outer:first-child h2.date-header{margin-top:6px}
+.blog-posts .post-outer{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:0 0 14px;transition:transform .15s ease,border-color .15s ease}
+.blog-posts .post-outer:hover{transform:translateY(-2px);border-color:var(--accent)}
+.post-title{margin:0 0 8px;font-size:22px;line-height:1.35;font-weight:800;letter-spacing:-0.02em}
+.post-title a{color:var(--ink)}
+.post-title a:hover{text-decoration:none;color:var(--accent)}
+.post-body{color:var(--ink2);font-size:16px}
+.jump-link{margin-top:10px}
+.jump-link a{font-weight:700;font-size:14px}
+.post-body img.thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:4px 0 14px}
+body.item-view .post-body img.thumb{display:none}
+.post-footer{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.post-footer-line{display:contents}
+.post-author{font-weight:600;color:var(--ink2)}
+.post-labels{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.post-labels a{background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:999px;font-weight:600;font-size:12px}
+.post-labels a:hover{text-decoration:none}
+.post-comment-link{margin-left:auto}
+.blog-pager{display:flex;justify-content:space-between;margin:28px 0 0;font-weight:600}
+.blog-pager .home-link{display:none}
+.status-msg-wrap{margin:28px 0 0;width:100%}
+.status-msg-body{position:static;padding:0;background:transparent;color:var(--muted);font-size:15px}
+.status-msg-border,.status-msg-bg{display:none}
+
+/* 글 페이지 */
+body.item-view .blog-posts .post-outer{background:transparent;border:0;padding:0;margin:0}
+body.item-view .blog-posts .post-outer:hover{transform:none}
+body.item-view h2.date-header{margin:34px 0 6px}
+body.item-view .post-title{font-size:34px;line-height:1.25;margin:0 0 22px}
+body.item-view .post-body{color:var(--ink);font-size:17.5px}
+.post-body p.deck{margin:0 0 18px;color:var(--ink2);font-size:17px;line-height:1.7}
+.blog-posts .post-body p.deck{margin:0}
+body.item-view .post-footer{border-top:1px solid var(--line);padding-top:16px;margin-top:36px}
+@media (max-width:600px){body.item-view .post-title{font-size:27px}}
+.post-body p{margin:0 0 1.15em}
+.post-body h2{font-size:22px;font-weight:800;letter-spacing:-0.02em;margin:2em 0 .7em;padding-left:14px;border-left:4px solid var(--accent);line-height:1.35}
+.post-body h3{font-size:19px;font-weight:700;margin:1.6em 0 .6em}
+.post-body ul,.post-body ol{padding-left:1.4em;margin:0 0 1.15em}
+.post-body li{margin-bottom:.35em}
+.post-body blockquote{margin:1.4em 0;padding:14px 18px;background:var(--bg2);border-left:4px solid var(--line);border-radius:0 10px 10px 0;color:var(--ink2)}
+.post-body table{width:100%;border-collapse:collapse;font-size:15px;margin:1.2em 0;display:block;overflow-x:auto}
+.post-body th,.post-body td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+@media (max-width:600px){.post-body table{font-size:14px}.post-body th,.post-body td{white-space:nowrap;padding:8px 10px}}
+.post-body th{background:var(--bg2);font-weight:700;white-space:nowrap}
+.post-body code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--bg2);padding:2px 6px;border-radius:6px}
+.post-body sup{font-size:11px;line-height:0;margin-left:2px}
+.post-body sup a{color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 5px;font-weight:600}
+.post-body sup a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+.post-body .notice{background:var(--notice-bg);border:1px solid var(--notice-line);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--ink2);margin:2em 0 0}
+.post-body hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+/* 강조 */
+.post-body strong{font-weight:800;color:var(--ink)}
+.post-body em{font-style:normal;color:var(--accent);font-weight:600}
+.post-body u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.post-body mark{background:var(--accent-soft);color:var(--ink);padding:0 4px;border-radius:3px}
+/* 핵심 숫자 타일 */
+.post-body .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 1.4em}
+.post-body .kv>div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.post-body .kv b{display:block;font-size:26px;font-weight:800;letter-spacing:-0.02em;line-height:1.1;color:var(--ink)}
+.post-body .kv span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+.post-body .kv i{font-style:normal;font-size:12px;font-weight:700;color:var(--accent)}
+/* 3줄 요약 */
+.post-body .tldr{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 1.6em;font-size:15.5px}
+.post-body .tldr>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.post-body .tldr ul{margin:0;padding-left:1.2em}
+.post-body .tldr li{margin-bottom:.3em}
+/* 차트 */
+.post-body figure.chart{margin:1.4em 0;padding:16px 16px 10px;background:var(--bg2);border:1px solid var(--line);border-radius:12px}
+.post-body figure.chart svg{display:block;width:100%;height:auto}
+.post-body figure.chart figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+/* 표 */
+.post-body table{border-radius:10px;border:1px solid var(--line)}
+.post-body td b{font-weight:800}
+.post-body .check{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:1.4em 0}
+.post-body .check>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .check ul{margin:0;padding-left:1.2em}
+.post-body .tldr li b,.post-body .check li b{color:var(--ink)}
+/* 자주 묻는 질문: 질문은 굵게, 답은 첫 마디가 결론 */
+.post-body .faq{border-top:1px solid var(--line);margin:2em 0 1.4em;padding-top:1em}
+.post-body .faq>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.post-body .faq dl{margin:0}
+.post-body .faq dt{font-weight:700;color:var(--ink);margin:1em 0 .3em;padding-left:1.6em;position:relative}
+.post-body .faq dt::before{content:'Q';position:absolute;left:0;color:var(--accent);font-weight:800}
+.post-body .faq dd{margin:0 0 .6em;padding-left:1.6em;color:var(--ink2)}
+/* 표 바로 아래 한 줄 캡션(출처·기준일) */
+.post-body p.table-note{font-size:13px;color:var(--muted);margin:-.6em 0 1.2em}
+/* 다음에 읽을 글: 손으로 고른 링크 2개 */
+.post-body .next{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:2em 0 1em}
+.post-body .next>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.post-body .next ul{margin:0;padding-left:1.1em}
+.post-body .next a{font-weight:700}
+/* 작성자 상자: 캐릭터 + 소개 + 이 글을 만드는 방법 */
+.post-body .author{display:flex;gap:14px;align-items:flex-start;background:var(--bg2);border-radius:14px;padding:16px 18px;margin:2.4em 0 0}
+.post-body .author img{width:96px;height:128px;border-radius:12px;object-fit:cover;flex:none;margin:0;border:0}
+.post-body .author b{display:block;color:var(--ink);font-size:16px}
+.post-body .author p{margin:.2em 0 0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
+.post-body .author p.how{font-size:13px;color:var(--muted);margin-top:.5em}
+/* 제 경우 (1인칭 관점) */
+.post-body .me{border:1px dashed var(--accent);border-radius:12px;padding:14px 18px;margin:1.6em 0;font-size:15.5px;color:var(--ink)}
+.post-body .me b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+/* 대표 사진 */
+.post-body figure.cover{margin:0 0 1.4em}
+.post-body figure.cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.post-body figure.cover figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+/* 본문 이미지 */
+.post-body figure.img{margin:1.4em 0}
+.post-body figure.img img{width:100%;max-height:520px;object-fit:cover;border-radius:12px}
+.post-body figure.img figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+/* 용어 설명 드롭박스 */
+.post-body details.term{border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin:.9em 0;padding:0}
+.post-body details.term summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:14.5px;list-style:none;display:flex;align-items:center;gap:8px}
+.post-body details.term summary::before{content:"?";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800;flex:0 0 auto}
+.post-body details.term summary::-webkit-details-marker{display:none}
+.post-body details.term[open] summary{border-bottom:1px solid var(--line)}
+.post-body details.term p{margin:0;padding:10px 14px 12px;font-size:14.5px;color:var(--ink2)}
+/* 더 깊이 */
+.post-body .deeper{border:1px solid var(--line);border-left:4px solid var(--ink2);border-radius:0 12px 12px 0;padding:14px 18px;margin:1.6em 0;background:var(--bg)}
+.post-body .deeper b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px}
+.post-body .deeper ul{margin:0;padding-left:1.2em}
+.post-body .deeper li{margin-bottom:.45em}
+
+/* 댓글 */
+.comments{margin-top:36px}
+.comments h4{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 10px}
+#comment-post-message{margin-top:20px}
+
+/* 사이드바 */
+.sidebar .widget{margin:0 0 30px}
+.sidebar .widget h2{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li{margin:0}
+/* 검색 */
+.BlogSearch table,.BlogSearch tbody{display:block;width:100%}
+.BlogSearch tr{display:flex;gap:6px;align-items:center}
+.BlogSearch td{display:block;padding:0;border:0}
+.BlogSearch td.gsc-input{flex:1}
+.BlogSearch input.gsc-input{width:100%;height:40px;font:inherit;font-size:14px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);outline:none;margin:0}
+.BlogSearch input.gsc-input:focus{border-color:var(--accent)}
+.BlogSearch input.gsc-search-button{height:40px;font:inherit;font-size:13px;font-weight:700;padding:0 14px;border:0;border-radius:10px;background:var(--accent);color:#fff;cursor:pointer;margin:0}
+/* 카테고리(라벨) → 칩 */
+.sidebar .Label ul{display:flex;flex-wrap:wrap;gap:8px}
+.sidebar .Label li a{display:inline-block;font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.sidebar .Label li a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.sidebar .Label li span{font-size:12px;color:var(--muted);margin-left:2px}
+/* 월별 보관함 → 평평한 목록 */
+.sidebar .BlogArchive .toggle,.sidebar .BlogArchive ul.posts{display:none}
+.sidebar .BlogArchive li.archivedate{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.sidebar .BlogArchive li.archivedate a{color:var(--ink2);font-weight:600}
+.sidebar .BlogArchive .post-count{color:var(--muted);font-size:12px;margin-left:4px}
+.sidebar .BlogArchive ul.hierarchy ul.hierarchy{padding-left:12px}
+/* 사이드바 소개 박스 */
+.side-about{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:14px;color:var(--ink2);margin-bottom:30px}
+.side-about strong{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+
+/* 푸터 */
+.site-footer{border-top:1px solid var(--line);background:var(--bg2);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+.site-footer .PageList ul{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.site-footer .PageList a{color:var(--ink2);font-weight:600}
+.footer-note{margin:0 0 10px;max-width:60ch}
+.footer-meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12px;color:var(--muted)}
+.footer-meta .section,.footer-meta .widget,.footer-meta .widget-content,.footer-meta h3{display:inline;margin:0;font-size:12px;font-weight:400;text-align:left!important}
+.footer-meta .widget{margin-right:16px}
+.footer-meta a{color:var(--muted)}
+
+.preview-bar{background:#FFF4D6;color:#5B4500;font-size:13px;line-height:1.5;padding:8px 16px;text-align:center}
+</style></head>
+<body class="item-view"><div style="position:sticky;top:0;z-index:9;background:#E8F5EE;padding:10px 16px;text-align:center">
+<button id="cp" style="font-size:16px;padding:10px 18px;border-radius:8px;border:0;background:#0a7d45;color:#fff">📋 전체 복사</button>
+<span id="cpok" style="margin-left:8px;font-size:14px"></span>
+<textarea id="cpt" readonly style="position:absolute;left:-9999px">✍️ 내 경험 넣기 — 사실일 때만 체크
+
+🎯 이번 글의 목적
+
+윷놀이를 실제로 어떻게 플레이하는지, 29밭 말판이 뭘 상징하는지, 2022년 국가무형문화재 지정과 2026년 12월 유네스코 등재 촉구 움직임까지 다루고, 세트 가격과 무료로 체험할 수 있는 곳을 안내한다.
+
+🧭 주요 토픽·전할 내용
+
+- 던지기 → 말 이동 → 상대 말 잡기 → 승리까지 실제 플레이 규칙과 다른 영어 글이 놓치는 디테일
+- 29밭 말판이 북두칠성을 본떴다는 상징과 기원을 둘러싼 학자들 간 이견
+- 2022년 국가무형문화재(공동체종목) 지정과 2026년 12월 유네스코 등재 촉구 성명
+- 세트 가격대와 남산골한옥마을처럼 무료로 체험할 수 있는 곳
+
+🙋 내 경험을 넣을 질문 5개
+
+자리마다 실제로 맞는 문장 하나에만 체크하세요. 체크하지 않은 자리는 글에서 빠져요.
+직접 쓰려면 PR에 댓글로 편하게 남기세요(명령어 필요 없음). 알맞은 자리에 다듬어 넣은 뒤 게시될 글의 한글 전문을 댓글로 보내요. 읽고 「실행해줘」라고 하면 게시돼요. 답은 댓글 하나에 모아 주세요.
+
+자리 1 · 어릴 때 설날에 가족이랑 윷놀이 직접 해보셨어요? 몇 명이서, 편은 어떻게 갈랐어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 2 · 모나 윷 나와서 한 번 더 던지는 거, 직접 겪어보니 진짜 짜릿하던가요? 상대 말 잡아본 기억 있으세요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 3 · 윷놀이 하다가 규칙 가지고 가족끼리 다툰 적 있어요? 어떤 규칙 때문이었어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 4 · 집에 세트가 없어서 바닥에 말판 그리거나 동전으로 말 대신 써보신 적 있어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)
+
+자리 5 · 남산골한옥마을이나 민속촌 같은 데서 윷놀이 직접 체험해보신 적 있어요? 어땠어요?
+
+(사실 카드로 만들 추천 문장이 없어요. 해당되면 직접 써 주세요.)</textarea></div>
+<script>document.getElementById("cp").onclick=function(){var t=document.getElementById("cpt"),ok=document.getElementById("cpok");
+function done(){ok.textContent="복사됐어요"}function old(){t.select();t.setSelectionRange(0,t.value.length);document.execCommand("copy");done()}
+if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(done,old)}else{old()}}</script><div class="preview-bar">Preview (private draft). Merging the PR publishes it.</div>
+<header class="site-header"><div class="wrap"><div id="header"><div class="titlewrapper"><h1>Korea with Binibi</h1></div></div></div></header>
+<div class="wrap"><div class="layout" style="grid-template-columns:minmax(0,1fr)"><main><div class="blog-posts"><div class="post-outer">
+<h3 class="post-title">Yutnori: Korea&#x27;s New Year Game, and Its UNESCO Push</h3><div class="post-body"><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Yut_Game_Board_and_Yut_Sticks_%281%29.jpg/1280px-Yut_Game_Board_and_Yut_Sticks_%281%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" width="1200" height="675" loading="lazy"/><p class="deck">Yutnori became Korean heritage in 2022, still isn't on UNESCO's list. How to play it, what the board means, and the Dec. 2026 push to fix that.</p><!--more--><figure class="cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Yut_Game_Board_and_Yut_Sticks_%281%29.jpg/1280px-Yut_Game_Board_and_Yut_Sticks_%281%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="A Joseon-era yutnori board and its four wooden sticks, on museum display" width="1200" height="900" loading="lazy"/><figcaption>A Joseon-era yutnori board and its four wooden sticks, on museum display · Photo: <a href="https://commons.wikimedia.org/wiki/File:Yut_Game_Board_and_Yut_Sticks_(1).jpg" rel="nofollow">고려</a> / Wikimedia Commons (CC BY 4.0)</figcaption></figure><div class="kv">
+<div><b>29</b><span>🌌 fields on the board</span><i>said to trace the Big Dipper, one of a few competing readings</i></div>
+<div><b>Nov. 11, 2022</b><span>🏛 became Korean national heritage</span><i>a "community item," like kimchi-making, with no single holder</i></div>
+<div><b>Dec. 3, 2026</b><span>🥋 North Korea's taekwondo joined UNESCO's list</span><i>yutnori still hasn't</i></div>
+<div><b>₩4,500+</b><span>💰 cheapest basic set online</span><i>about $3.38 at the December 2026 rate</i></div>
+</div>
+
+<p>A stick clatters onto the floor, flat side up, and half the room erupts before the second one even lands. On the warm floor of a grandparents' apartment during Seollal, four spinning sticks can turn into the loudest five seconds of the whole holiday, cousins all shouting over whether a half-turned stick counts as up or down. It's the kind of scene a drama's hanok set never quite holds long enough to show, because the camera always cuts away right as the real argument starts over who goes first. The sticks haven't changed in centuries, and neither has the argument.</p>
+<h2>🎲 How do you actually play yutnori, and what do most guides leave out?</h2>
+<p><strong>Four sticks and a 29-field board decide everything: toss, count how many land face-down, move your team's tokens that far, and get all four home before the other side does.</strong> Two players or two teams each field four tokens, called <em>mal</em>, racing around a board called a <em>malpan</em>, according to the <a href="https://encykorea.aks.ac.kr/Article/E0042794">Academy of Korean Studies' encyclopedia entry on the game</a>. Before anyone moves a token, each side tosses two sticks just to see who starts: both landing face-down ranks highest, both face-up ranks next, and one of each ranks lowest.</p>
+<p>The real throw uses all four sticks, and the result is counted by how many land face-down, not face-up.</p>
+<table>
+<thead>
+<tr>
+<th>Face-down sticks</th>
+<th>Result</th>
+<th>Named for</th>
+<th>Steps moved</th>
+<th>Extra throw</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>윷 (yut)</td>
+<td>A cow</td>
+<td>4</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>1</td>
+<td>걸 (geol)</td>
+<td>A sheep</td>
+<td>3</td>
+<td>No</td>
+</tr>
+<tr>
+<td>2</td>
+<td>개 (gae)</td>
+<td>A dog</td>
+<td>2</td>
+<td>No</td>
+</tr>
+<tr>
+<td>3</td>
+<td>도 (do)</td>
+<td>A pig</td>
+<td>1</td>
+<td>No</td>
+</tr>
+<tr>
+<td>4</td>
+<td>모 (mo)</td>
+<td>A horse</td>
+<td>5</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">Encyclopedia of Korean Culture (Academy of Korean Studies), checked 2026-12-29.</p>
+
+<p>The animal names aren't decorative. A pig covers a step at a time, a dog a little more, a sheep more again, and by the time you reach a horse, one of its strides covers roughly what a pig needs five of to match. That's also the logic behind the bonus throw: land mo or yut, the horse or the cow, and you throw again, and you can keep throwing for as long as you keep landing one of the two.</p>
+<details class="term"><summary>What is 참먹이 (chammeogi)?</summary><p>The board's last field before the exit. A token has to clear it before your side can count that trip home as finished.</p></details>
+
+<p><strong>Landing on an opponent's token does more than send it back to the start.</strong> It also earns your side another throw, the same bonus a mo or yut gets you. Several English how-to-play guides describe the send-back-to-start part and stop there, which matters once you're the one keeping score and wondering why your turn isn't over yet.</p>
+<figure class="img"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@95d7e0730d73b9dcec698505a46668f4e3af47e2/illus/ai-d92351ec.jpg" alt="Four sticks caught mid-toss, three rounded sides up and one flat side up" width="1200" height="675" loading="lazy"/><figcaption>Four sticks caught mid-toss, three rounded sides up and one flat side up · Illustration (AI-generated)</figcaption></figure>
+
+<h2>🌌 Why does the board look like the night sky, and who even started this?</h2>
+<p><strong>The 29-field board almost certainly means something, but no single source agrees on exactly what.</strong> Korea's Ministry of Culture describes it as shaped to follow the Big Dipper circling the North Star, though it frames that as a popular account rather than settled fact. The Academy of Korean Studies' encyclopedia gives a more detailed version instead: a Joseon-era theory treating the outer ring as heaven and the inner square as earth, with the center read as the pole star and the ring of fields as the 28 lunar mansions, the paths said to trace the sun through the solstices and equinoxes. That same entry adds that none of the game's origin theories, this one included, has solid supporting evidence, so it's worth treating any single confident answer with some suspicion.</p>
+<p>The game may have started as a way to guess the next harvest rather than just pass a winter afternoon. The same encyclopedia ties its oldest form to a divination contest: a mountain team against a lowland team, played at Jeongwol Daeboreum, the first full moon of the lunar year, with the winning side's terrain read as the one due for the better harvest that year.</p>
+<figure class="img"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@a7e5c1b010295f4e9febe6427bc6cebb057cf0df/illus/ai-691dc257.jpg" alt="A token taking one of the board&#x27;s diagonal shortcuts toward the center" width="1200" height="675" loading="lazy"/><figcaption>A token taking one of the board&#x27;s diagonal shortcuts toward the center · Illustration (AI-generated)</figcaption></figure>
+
+<p>Nobody has actually settled how old the game is, and the honest answer is more interesting than a confident one. The Joseon scholar Yi Ik called it a holdover from Goryeo custom.</p>
+<p>Chinese records, the <em>Beishi</em> and the <em>Taiping Yulan</em>, describe a similar Baekje-era game, which some historians read as proof it predates the Three Kingdoms period entirely. Separately, Japanese scholarship on the eighth-century <em>Man'yōshū</em> suggests a related game had already reached Japan from Silla by then. Three respected readings, three different centuries, and no consensus among them.</p>
+<h2>🏛 Is yutnori on UNESCO's heritage list, and can you go play it?</h2>
+<p><strong>Not yet. Korea made yutnori a domestic national heritage item in 2022, but as of December 2026 it still isn't on UNESCO's list, and a group of Korean yut researchers just asked the government to move faster.</strong> The Cultural Heritage Administration announced plans to designate it on September 26, 2022, and finalized the designation on November 11, 2022. It went in as a <strong>"community item,"</strong> the same category as kimchi-making and jang-making, because yutnori is practiced across the whole peninsula with no single family or group that could be named its holder. The administration's own reasoning cited the game's long history, its detailed records in the <em>Annals of the Joseon Dynasty</em>, and a transmission inside families and villages that has never actually broken.</p>
+<details class="term"><summary>What is a 공동체종목 (community item)?</summary><p>A heritage category with no individual or group recognized as the "holder," used when a tradition belongs to the whole country rather than one family line or workshop, as with kimchi-making and jang-making.</p></details>
+
+<p>On December 21, 2026, eleven yut-related organizations, including the Korea Yut Culture Institute, issued a joint statement pushing Korea's government toward a UNESCO Intangible Cultural Heritage bid for yutnori. The timing wasn't random. North Korea's own version of taekwondo had just joined UNESCO's list on December 3, 2026, its sixth entry on that list, and the institute's statement pointed to China's own registration of a related stick-and-board game as national heritage, backed by a museum of its own, as a reason not to wait any longer.</p>
+<p>Institute director Lim Chae-woo retired after 20 years of teaching and put his own severance pay into renting a hall in Seoul's Guro district, where the first Traditional Yut Culture Exhibition opened free to the public on December 21, 2026, showing more than 50 Joseon-era yut sticks and over 30 historic boards. Lim argues the board's 29 fields once worked as a prehistoric lunar calendar, a claim that is his own and that no archaeologist has signed off on.</p>
+<p>A basic cloth set starts cheap enough that owning one isn't really the barrier.</p>
+<table>
+<thead>
+<tr>
+<th>Set</th>
+<th>Price (KRW)</th>
+<th>Price (USD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basic cloth set</td>
+<td>₩4,500</td>
+<td>$3.38</td>
+</tr>
+<tr>
+<td>Mid-range, 15 cm sticks</td>
+<td>₩5,900</td>
+<td>$4.43</td>
+</tr>
+<tr>
+<td>Large traditional set</td>
+<td>₩8,900</td>
+<td>$6.69</td>
+</tr>
+<tr>
+<td>Premium birch-wood set</td>
+<td>₩16,200</td>
+<td>$12.17</td>
+</tr>
+</tbody>
+</table>
+<p class="table-note">11st and SSG online listings, cross-checked across two separate searches on 2026-12-29; retail prices vary by seller and season. USD at ₩1,331.27 per dollar, Dec. 29, 2026.</p>
+
+<p><u>If buying a set first feels like overkill, Namsangol Hanok Village charges no admission at all and sets aside its Pigeumjeong yard for visitors to play yunnori on the spot</u>, alongside jegichagi and biseokchigi. Seoul's own city media page lists simple hours, 9 a.m. to 6 p.m., closed Mondays, while the Korea Tourism Organization's English page instead gives longer seasonal hours; call ahead if your visit depends on the exact closing time.</p>
+<div class="deeper"><b>Go deeper</b><ul>
+<li><b>If you have one more day</b> Lim Chae-woo's free Traditional Yut Culture Exhibition in Seoul's Guro district opened December 21, 2026, with Joseon-era sticks and boards on display.</li>
+<li><b>What locals argue about</b> Whether Lim's "prehistoric lunar calendar" reading of the board is a real find or a reach, since no archaeologist has backed it yet.</li>
+<li><b>Watch for</b> Whether Korea actually files a UNESCO nomination now that North Korea's taekwondo got there first.</li>
+</ul></div>
+
+<p>Lim's "Stone Age calendar" theory is worth filing under interesting, not settled, until an archaeologist actually backs it. The ₩4,500 starter set is cheap enough to risk on one Seollal afternoon regardless of how the UNESCO push turns out, and <u>Namsangol Hanok Village's free table is the lower-stakes way to find out before you buy one</u>. Prices and hours were checked on 2026-12-30; they change, so double-check before you go.</p>
+<div class="next"><b>Read next</b><ul><li><a href="https://korea-by-numbers.blogspot.com/2026/12/seollal-explained-koreas-real-lunar-new.html">Seollal Explained: Korea&#x27;s Real Lunar New Year Customs</a></li><li><a href="https://korea-by-numbers.blogspot.com/2026/10/korean-folk-village-tickets-buses-and.html">Korean Folk Village: Tickets, Buses and Seasonal Shows</a></li></ul></div>
+
+<h2>Sources</h2>
+<ul>
+<li>[official] <a href="https://encykorea.aks.ac.kr/Article/E0042794">Encyclopedia of Korean Culture (한국민족문화대백과), Academy of Korean Studies, "윷놀이"</a></li>
+<li>[official] <a href="https://www.mcst.go.kr/usr/child/enter/play/yutnori.jsp">Ministry of Culture, Sports and Tourism (children's portal), "윷놀이"</a></li>
+<li>[official] <a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156527553">Cultural Heritage Administration via korea.kr, pre-announcement of yutnori's heritage designation (Sept. 26, 2022)</a></li>
+<li>[press] <a href="https://www.fnnews.com/news/202211110901158544">Financial News, on yutnori's final designation as a national intangible heritage community item (Nov. 11, 2022)</a></li>
+<li>[press] <a href="https://sports.khan.co.kr/article/202612221248003">Kyunghyang Shinmun Sports, on the Korea Yut Culture Institute's joint statement and exhibition (Dec. 22, 2026)</a></li>
+<li>[official] <a href="https://ich.unesco.org/en/RL/taekwon-do-traditional-martial-art-in-the-democratic-people-s-republic-of-korea-02266?RL=02266">UNESCO Intangible Cultural Heritage, "Taekwon-Do, traditional martial art in the Democratic People's Republic of Korea"</a></li>
+<li>[official] <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112249">Korea Tourism Organization, Namsangol Hanok Village</a></li>
+<li>[official] <a href="https://mediahub.seoul.go.kr/archives/2000526">Seoul Metropolitan Government media hub, Namsangol Hanok Village hours and admission</a></li>
+<li>[other] <a href="https://www.11st.co.kr/products/4017609378">11st, basic yutnori set listing, checked 2026-12-29</a></li>
+<li>[other] <a href="https://www.ssg.com/item/itemView.ssg?itemId=1000053381306">SSG.com, traditional yutnori set listing, checked 2026-12-29</a></li>
+<li>[other] <a href="https://api.frankfurter.dev/v1/latest?from=USD&amp;to=KRW">Frankfurter exchange-rate API, USD/KRW close Dec. 29, 2026 (₩1,331.27/$1)</a></li>
+</ul><div class="author"><img src="https://cdn.jsdelivr.net/gh/binibi-project/blog-assets@cb92786aa04eedf1a1dc56e668e2da27bfc78cac/author-la-480.jpg" alt="Illustration of Binibi, the author (AI-drawn)" width="96" height="128"/><div><b>Binibi</b><p>A Korean living in Seoul who checks the timetable before trusting the brochure.</p><p class="how">Drafted and researched with AI help, checked against the sources, then read and approved by me before it goes up.</p></div></div><!--post:2026-12-30-yutnori-korean-new-year-game-explained--></div>
+</div></div></main></div></div></body></html>
